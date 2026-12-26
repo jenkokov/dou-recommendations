@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Що рекомендує Женя — рекомендації з DOU News</title>
+<meta name="description" content="{{SUMMARY}}: сервіси, статті, ігри та сайти, на яких можна залипнути.">
+<meta property="og:title" content="Що рекомендує Женя">
+<meta property="og:description" content="{{SUMMARY}}">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='7' fill='%23ffd91a'/><path d='M10 6h12v20l-6-5-6 5z' fill='%2314171c'/></svg>">
+<link rel="alternate" type="text/markdown" href="recommendations.md" title="Markdown для агентів">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+<h1>Що рекомендує <mark>Женя</mark></h1>
+<p class="lead">{{SUMMARY}}: сервіси, статті, ігри та сайти, на яких можна залипнути.</p>
+<p class="agents">Для агентів: <a href="recommendations.md">recommendations.md</a> і <a href="recommendations.json">recommendations.json</a></p>
+</header>
+<div class="controls" role="search">
+<div class="row">
+<input id="q" type="search" placeholder="Пошук: мапи, агенти, Mac…" aria-label="Пошук рекомендацій" autocomplete="off">
+<button type="button" id="random">Здивуй мене</button>
+</div>
+<div class="chips">
+<button type="button" class="chip" data-category="" aria-pressed="true">Усе <span>{{TOTAL}}</span></button>
+{{CHIPS}}
+</div>
+</div>
+<main>
+<p id="status" role="status"></p>
+{{EPISODES}}
+</main>
+<footer><p>Описи — стислий переказ сказаного у випусках. Нові рекомендації щопонеділка на <a href="https://www.youtube.com/@DOU_youtube">YouTube-каналі DOU</a>.</p></footer>
+<script src="app.js"></script>
+</body>
+</html>

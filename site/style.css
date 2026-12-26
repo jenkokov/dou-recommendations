@@ -1,0 +1,74 @@
+@font-face { font-family: Fixel; src: url(fonts/FixelText-Regular.woff2) format("woff2"); font-weight: 400; font-display: swap; }
+@font-face { font-family: Fixel; src: url(fonts/FixelText-SemiBold.woff2) format("woff2"); font-weight: 600; font-display: swap; }
+@font-face { font-family: "Fixel Display"; src: url(fonts/FixelDisplay-Bold.woff2) format("woff2"); font-weight: 700; font-display: swap; }
+
+:root {
+  --bg: light-dark(#fff, #14171c);
+  --ink: light-dark(#14171c, #eef0f3);
+  --muted: light-dark(#5b626d, #a0a8b4);
+  --line: light-dark(#dfe2e7, #30353e);
+  --field: light-dark(#f2f4f6, #1f242b);
+  --mark: #ffd91a;
+  --on-mark: #14171c;
+  color-scheme: light dark;
+}
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+body { margin: 0 auto; max-width: 1080px; padding: 0 24px; background: var(--bg); color: var(--ink); font: 400 1rem/1.55 Fixel, system-ui, sans-serif; }
+h1, h2, h3 { font-family: "Fixel Display", Fixel, system-ui, sans-serif; font-weight: 700; margin: 0; text-wrap: balance; }
+p { margin: 0; }
+a { color: inherit; text-decoration-color: var(--muted); text-underline-offset: .2em; }
+a:hover { text-decoration-color: currentColor; }
+button, input { font: inherit; color: inherit; }
+button { cursor: pointer; }
+:focus-visible { outline: 3px solid var(--mark); outline-offset: 2px; box-shadow: 0 0 0 2px var(--ink); }
+
+.top { padding: 72px 0 32px; }
+h1 { font-size: clamp(2.4rem, 7.5vw, 5rem); line-height: 1.04; letter-spacing: -.025em; }
+mark { background: var(--mark); color: var(--on-mark); padding: 0 .14em; border-radius: .1em; }
+.lead { margin-top: 20px; font-size: 1.2rem; max-width: 40em; }
+.agents { margin-top: 8px; color: var(--muted); }
+
+.controls { padding: 16px 0; background: var(--bg); border-bottom: 1px solid var(--line); }
+.row { display: flex; gap: 8px; }
+#q { flex: 1; min-width: 0; height: 48px; padding: 0 16px; border: 1px solid transparent; border-radius: 8px; background: var(--field); }
+#q::placeholder { color: var(--muted); }
+#random { height: 48px; padding: 0 20px; border: 0; border-radius: 8px; background: var(--mark); color: var(--on-mark); font-weight: 600; white-space: nowrap; }
+.chips { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
+.chip { min-height: 36px; padding: 4px 12px; border: 1px solid var(--line); border-radius: 8px; background: none; }
+.chip span { color: var(--muted); font-variant-numeric: tabular-nums; }
+.chip:hover { border-color: var(--ink); }
+.chip[aria-pressed=true] { background: var(--ink); border-color: var(--ink); color: var(--bg); }
+.chip[aria-pressed=true] span { color: inherit; }
+
+#status { padding-top: 24px; color: var(--muted); }
+#status:empty { display: none; }
+.episode { display: grid; grid-template-columns: 180px 1fr; gap: 32px; padding: 40px 0; border-bottom: 1px solid var(--line); }
+.episode header { align-self: start; position: sticky; top: 24px; }
+h2 { font-size: 2rem; line-height: 1.1; font-variant-numeric: tabular-nums; }
+time { color: var(--muted); }
+.items { display: grid; gap: 40px; min-width: 0; }
+.item { max-width: 42em; scroll-margin-top: 24px; overflow-wrap: anywhere; }
+.item:target { box-shadow: -16px 0 0 var(--bg), -20px 0 0 var(--mark); }
+.meta, .foot, .note { font-size: .9rem; color: var(--muted); }
+h3 { font-size: 1.4rem; line-height: 1.25; margin: 2px 0 8px; }
+h3 a { text-decoration: none; }
+h3 a:hover { background: var(--mark); color: var(--on-mark); }
+.why { margin-top: 8px; }
+b { font-weight: 600; }
+.links { margin: 8px 0 0; padding-left: 20px; }
+.note { margin-top: 8px; }
+.foot { display: flex; flex-wrap: wrap; gap: 4px 14px; margin-top: 12px; }
+.tag { padding: 0; border: 0; background: none; color: var(--muted); }
+.tag::before { content: "#"; }
+.tag:hover { color: var(--ink); text-decoration: underline; }
+footer { padding: 32px 0 64px; color: var(--muted); }
+
+@media (max-width: 720px) {
+  body { padding: 0 16px; }
+  .top { padding: 40px 0 24px; }
+  .episode { grid-template-columns: 1fr; gap: 20px; padding: 32px 0; }
+  .episode header { position: static; display: flex; align-items: baseline; gap: 12px; }
+  h2 { font-size: 1.5rem; }
+  #random { padding: 0 14px; }
+}

@@ -1,0 +1,1415 @@
+{
+  "categories": {
+    "ai-tools": "AI-інструменти",
+    "ai-ideas": "AI: ідеї та тренди",
+    "dev": "Розробка",
+    "tools": "Корисні сервіси",
+    "explore": "Позалипати",
+    "culture": "Ігри, кіно, книжки",
+    "life": "Робота й життя"
+  },
+  "episodes": [
+    {
+      "number": 281,
+      "date": "2026-12-21",
+      "videoId": "DkSqPrNTgZQ",
+      "items": [
+        {
+          "title": "Oiapeda",
+          "url": "https://github.com/victorcarrico/oiapeda",
+          "category": "explore",
+          "format": "Інструмент",
+          "time": 1452,
+          "about": "Спільний плейліст для вечірки, який хостиш у себе: гості сканують QR і без реєстрації додають музику з YouTube та голосують за треки.",
+          "why": "Схоже на Spotify Jam, але з голосуванням. Рішення ще сире, його треба форкнути й захостити, та я такі штуки обожнюю і вже збираю вечір настолок.",
+          "tags": ["музика", "open source", "self-hosted"]
+        },
+        {
+          "title": "ChatY2K",
+          "url": "https://chaty2k.com/?c=cmxud56lm0g5z9801d3uf5lf7",
+          "category": "explore",
+          "format": "Сервіс",
+          "time": 1525,
+          "about": "Чат із моделлю, натренованою на даних до кінця 1999 року.",
+          "why": "Така собі машина часу. Я спитав про нові можливості для бізнесу, і воно порадило e-commerce, куди венчурні капіталісти несуть гроші.",
+          "tags": ["LLM", "ретро"]
+        }
+      ]
+    },
+    {
+      "number": 280,
+      "date": "2026-12-14",
+      "videoId": "Kdua2cGAxxc",
+      "items": [
+        {
+          "title": "State of AI 2026 від OpenRouter",
+          "url": "https://openrouter.ai/state-of-ai/2026",
+          "category": "ai-ideas",
+          "format": "Стаття",
+          "time": 1219,
+          "about": "Велика інтерактивна аналітика OpenRouter про те, якими моделями користувалися протягом року.",
+          "why": "Відкриті моделі займають там 78% трафіку в токенах проти 31% у грудні 2025-го. Варто повивчати, щоб розуміти, куди рухається світ.",
+          "tags": ["аналітика", "open-weight", "LLM"]
+        },
+        {
+          "title": "EDC-ліхтарики: RovyVon Aurora A8, Olight Oclip 2 Pro, Wuben G5",
+          "links": [
+            {
+              "title": "RovyVon Aurora A8",
+              "url": "https://www.google.com/search?q=RovyVon+Aurora+A8"
+            },
+            {
+              "title": "Olight Oclip 2 Pro",
+              "url": "https://www.google.com/search?q=Olight+Oclip+2+Pro"
+            },
+            {
+              "title": "Wuben G5",
+              "url": "https://www.google.com/search?q=Wuben+G5"
+            }
+          ],
+          "category": "life",
+          "format": "Річ",
+          "time": 1280,
+          "about": "Три кишенькові ліхтарики на щодень (everyday carry).",
+          "why": "Три мої улюблені, з яких варто почати. У RovyVon є ультрафіолет, в Olight зручна кліпса й магніт, у Wuben повертається голівка.",
+          "tags": ["EDC", "гаджети"]
+        }
+      ]
+    },
+    {
+      "number": 279,
+      "date": "2026-12-07",
+      "videoId": "wWTx5yDGrik",
+      "items": [
+        {
+          "title": "HUMAN.md",
+          "url": "https://www.human-md.ai/",
+          "category": "ai-ideas",
+          "format": "Сайт",
+          "time": 1583,
+          "about": "Інтерактивний маніфест Briana (Mazzio) May про роботу зі штучним інтелектом: такий собі md-файл, але для людини.",
+          "why": "Багато з цих принципів я й сам просував у своїй команді, наприклад свідомо ламати правила. Можна надихнутися й поділитися з іншими.",
+          "tags": ["маніфест", "робота з AI"]
+        },
+        {
+          "title": "The Organizational AI Gap",
+          "url": "https://www.oneusefulthing.org/p/the-organizational-ai-gap",
+          "category": "ai-ideas",
+          "format": "Стаття",
+          "time": 1655,
+          "about": "Ethan Mollick описує чотири способи, як AI може жити в організації: dark factory, окремий тіммейт, спільні скіли та організаційна операційна система.",
+          "why": "Класний ментальний фреймворк, який добре систематизує те, чим я вже користувався. Стаття невелика.",
+          "tags": ["організації", "менеджмент"]
+        }
+      ]
+    },
+    {
+      "number": 278,
+      "date": "2026-11-30",
+      "videoId": "n5bK76ivsfY",
+      "items": [
+        {
+          "title": "Гід початківця з локального AI",
+          "url": "https://www.gpupartner.com/blog/beginners-guide-local-ai-inkling-qwen-unsloth",
+          "category": "ai-tools",
+          "format": "Стаття",
+          "time": 793,
+          "about": "Короткий гайд із запуску моделей у себе на прикладі Inkling, Qwen та Unsloth: які є параметри, що потрібно і як роздати модель на локальну мережу.",
+          "why": "Підійде, якщо ви ще не працювали з Ollama й подібними інструментами. Я вже скидав його друзям.",
+          "tags": ["локальні моделі", "Qwen", "Unsloth"]
+        },
+        {
+          "title": "Mechanical Pencil",
+          "url": "https://mechanical-pencil.com/",
+          "category": "explore",
+          "format": "Сайт",
+          "time": 840,
+          "about": "Інтерактивні схеми механізмів: механічний олівець, замок, Zippo, пульверизатор та інші, розібрані на компоненти.",
+          "why": "Чистий інженерний захват, навіть якщо ви знаєте, як воно працює. І гарно показати дитині.",
+          "tags": ["інженерія", "інтерактив", "дітям"]
+        }
+      ]
+    },
+    {
+      "number": 277,
+      "date": "2026-11-23",
+      "videoId": "O3gLCMDePJ0",
+      "items": [
+        {
+          "title": "Berrry Wine",
+          "url": "https://wine-assembly.berrry.app/",
+          "category": "explore",
+          "format": "Сайт",
+          "time": 1368,
+          "about": "Емулятор Windows 98 просто в браузері: Diablo, StarCraft, Winamp, Quake 3 Arena і другий Need for Speed.",
+          "why": "Запускається за секунди й працює ідеально. Я пробігав у Quake непристойну кількість часу.",
+          "tags": ["ретро", "ігри", "емулятор"]
+        },
+        {
+          "title": "Inkling 2 Mini",
+          "url": "https://thinkingmachines.ai/news/inkling-2-mini/",
+          "category": "ai-tools",
+          "format": "Модель",
+          "time": 1420,
+          "about": "Модель від Thinking Machines Lab для локального запуску на MacBook від 32 ГБ пам’яті.",
+          "why": "За результатами випереджає значно більші моделі. Добре видно, куди все рухається: багато задач уже не потребують хмари.",
+          "tags": ["локальні моделі", "LLM", "Mac"]
+        }
+      ]
+    },
+    {
+      "number": 276,
+      "date": "2026-11-16",
+      "videoId": "DEviAsf7JDI",
+      "items": [
+        {
+          "title": "Watched",
+          "url": "https://www.watched.earth/",
+          "category": "explore",
+          "format": "Сайт",
+          "time": 1395,
+          "about": "Обираєте точку на Землі й бачите, які супутники її знімали, з якої траєкторії, та як місце змінювалося за роки. Також показує прольоти МКС.",
+          "why": "Я подивився, як будувався мій ЖК, і залип на 45 хвилин. Зроблено дуже красиво.",
+          "tags": ["супутники", "мапи", "космос"]
+        },
+        {
+          "title": "Foldable Flight",
+          "url": "https://www.foldableflight.com/",
+          "category": "explore",
+          "format": "Сайт",
+          "time": 1465,
+          "about": "Колекція дизайнів паперових літачків із рейтингами, складністю та нагородами.",
+          "why": "Є рекордсмен Гіннеса з найдовшого польоту, є найшвидший, а є просто красиві. Лишилося купити міцніший папір.",
+          "tags": ["папір", "дітям", "хобі"]
+        }
+      ]
+    },
+    {
+      "number": 275,
+      "date": "2026-11-09",
+      "videoId": "N5UPRMgBFgQ",
+      "items": [
+        {
+          "title": "Критичне мислення, коли роботу роблять агенти",
+          "url": "https://x.com/addyosmani/status/2117512471930167377",
+          "category": "ai-ideas",
+          "format": "Тред",
+          "time": 1451,
+          "about": "Текст Addy Osmani про те, які зусилля варто залишати за собою, коли роботу виконують агенти.",
+          "why": "Допомагає не перетворитися на м’ясне проксі. Думаю, її треба прочитати всім.",
+          "tags": ["критичне мислення", "агенти"]
+        },
+        {
+          "title": "How to be more ambitious",
+          "url": "https://felixrieseberg.com/how-to-be-more-ambitious-a-tutorial-for-humans-with-models/",
+          "category": "ai-ideas",
+          "format": "Стаття",
+          "time": 1495,
+          "about": "Felix Rieseberg про те, що лишається за людиною і як бути амбітнішим, коли всі можуть зробити одне й те саме за два промпти.",
+          "why": "Надихає залишатися амбітним, а не розкисати, і підказує, над чим працювати в собі, дітях і близьких.",
+          "tags": ["амбіції", "розвиток"]
+        }
+      ]
+    },
+    {
+      "number": 274,
+      "date": "2026-11-02",
+      "videoId": "Q7Oh3kTvgK8",
+      "items": [
+        {
+          "title": "Local Wikipedia",
+          "url": "https://edjefferson.com/localwiki/",
+          "category": "explore",
+          "format": "Сайт",
+          "time": 1409,
+          "about": "Ставите точку на мапі й отримуєте статті Вікіпедії про все в радіусі кількох кілометрів.",
+          "why": "Цікаво взяти не центр Києва, а якісь околиці, і подивитися, що там відбувалося.",
+          "tags": ["Вікіпедія", "мапи", "історія"]
+        },
+        {
+          "title": "TreeAlive Atlas",
+          "url": "https://treealive.com/",
+          "category": "explore",
+          "format": "Сайт",
+          "time": 1449,
+          "about": "Атлас історичних мап: наводите на місце й гортаєте, як його малювали від найдавніших мап до сучасних.",
+          "why": "Дуже залипательно, якщо любите мапи та історію. Є UX-проблеми, але робота монументальна.",
+          "tags": ["мапи", "історія"]
+        }
+      ]
+    },
+    {
+      "number": 273,
+      "date": "2026-10-26",
+      "videoId": "NbX3vsk7N_8",
+      "items": [
+        {
+          "title": "The People Holding Up the Internet",
+          "url": "https://sheets.works/data-viz/holding-up-the-internet",
+          "category": "explore",
+          "format": "Сайт",
+          "time": 1648,
+          "about": "Візуалізація про людей, які роками підтримують критичні для інтернету open source проєкти: curl, zlib, SQLite, core-js, базу часових поясів.",
+          "why": "Більшість із них не отримує майже ніякого фінансування. Маємо бути їм вдячними. Порадив мій колишній колега, а нині захисник Юрко.",
+          "tags": ["open source", "візуалізація даних"]
+        },
+        {
+          "title": "30 Months on the Exponential",
+          "url": "https://www.oneusefulthing.org/p/30-months-on-the-exponential-in-charts",
+          "category": "ai-ideas",
+          "format": "Стаття",
+          "time": 1730,
+          "about": "Ethan Mollick у графіках показує, як за 30 місяців зросли можливості моделей і складність задач, які вони беруть.",
+          "why": "За щоденними новинами не помічаєш, наскільки швидко все змінюється. Можна навіть не читати, а просто пройтися по графіках.",
+          "tags": ["графіки", "LLM", "тренди"]
+        }
+      ]
+    },
+    {
+      "number": 272,
+      "date": "2026-10-19",
+      "videoId": "vd-vvZnmw1E",
+      "items": [
+        {
+          "title": "Jev Meets the Trolley Problem",
+          "url": "https://zachlandes.com/trolley-problem/",
+          "category": "ai-ideas",
+          "format": "Стаття",
+          "time": 1521,
+          "about": "Інтерактивне дослідження Zach Landes: як Jev та інші моделі для прийняття рішень розв’язують проблему вагонетки, зокрема коли на колії ваш останній сервер.",
+          "why": "Можна самому розставити людей і сервери та подивитися, кого обере модель. Класно, що відповідь видно не одразу.",
+          "tags": ["етика", "LLM", "інтерактив"]
+        }
+      ]
+    },
+    {
+      "number": 271,
+      "date": "2026-10-12",
+      "videoId": "6zeMYmrbFP0",
+      "items": [
+        {
+          "title": "BIGWORDS.PAGE",
+          "url": "https://bigwords.page/",
+          "category": "tools",
+          "format": "Сервіс",
+          "time": 1912,
+          "about": "Показує великий текст на весь екран: слова, шрифт, колір, фон і анімація задаються параметрами в URL.",
+          "why": "Зручно для автоматизацій і домашніх екранів. Потрібно раз на два місяці, зате тоді дуже. Безкоштовно й без реєстрації.",
+          "tags": ["автоматизація", "екрани"]
+        },
+        {
+          "title": "Гаррі Поттер і напівкровний Принц, велике ілюстроване видання",
+          "url": "https://store.ababahalamaha.com.ua/harri-potter-i-napivkrovnyi-prynts-velyke-iliustrovane-vydannia",
+          "category": "culture",
+          "format": "Книга",
+          "time": 1974,
+          "about": "Шоста книга серії у великому ілюстрованому виданні від «А-ба-ба-га-ла-ма-га».",
+          "why": "Неповторна якість: ми з донькою в абсолютному захваті. Варто взяти хоча б для колекції й підтримати українське книговидання.",
+          "tags": ["книжки", "українське", "дітям"]
+        }
+      ]
+    },
+    {
+      "number": 270,
+      "date": "2026-10-05",
+      "videoId": "BFhvnd06smo",
+      "items": [
+        {
+          "title": "Perfect Slice",
+          "url": "https://www.perfectslice.fun/",
+          "category": "explore",
+          "format": "Гра",
+          "time": 1616,
+          "about": "Браузерна мінігра: провести лінію так, щоб відрізати від фігури заданий відсоток.",
+          "why": "Не знаю чому, але це дуже залипательно. Відкрив і отямився через 20 хвилин.",
+          "tags": ["браузерна гра"]
+        },
+        {
+          "title": "Поради Andrej Karpathy про спілкування з LLM",
+          "url": "https://x.com/karpathy/status/2105819303471976479",
+          "category": "ai-tools",
+          "format": "Тред",
+          "time": 1645,
+          "about": "Як отримувати від моделі зрозумілі відповіді: просити діаграми й HTML-сторінки замість простирадл тексту та спрощену технічну англійську ASD-STE100.",
+          "why": "ASD-STE100 я одразу прописав усім своїм агентам. Три абзаци перетворюються на кілька пунктів, а зрозуміло так само.",
+          "tags": ["промпти", "ASD-STE100"]
+        }
+      ]
+    },
+    {
+      "number": 269,
+      "date": "2026-09-28",
+      "videoId": "9fo4DFwgRJA",
+      "items": [
+        {
+          "title": "Rails World 2026: відкриття від DHH",
+          "url": "https://www.youtube.com/watch?v=vDjW_dRyKXY",
+          "category": "dev",
+          "format": "Відео",
+          "time": 1247,
+          "about": "Кейноут автора Ruby on Rails: чи читати пул-реквести, чи писатимемо код руками і чи варто цього вчитися.",
+          "why": "DHH часто каже завчасно те, що збувається за кілька років. Дивитися варто, навіть якщо ви не з Rails або не згодні.",
+          "tags": ["Ruby on Rails", "конференції", "DHH"]
+        },
+        {
+          "title": "A Functional Taxonomy of World Models",
+          "url": "https://drfeifei.substack.com/p/a-functional-taxonomy-of-world-models",
+          "category": "ai-ideas",
+          "format": "Стаття",
+          "time": 1307,
+          "about": "Fei-Fei Li пояснює, що таке world models, які вони бувають і чому важливі.",
+          "why": "Невелика стаття, після якої можна підтримати розмову про світові моделі. Порадив Ярослав Ажнюк.",
+          "tags": ["world models"]
+        }
+      ]
+    },
+    {
+      "number": 268,
+      "date": "2026-09-21",
+      "videoId": "T9P4S6sB5qU",
+      "items": [
+        {
+          "title": "AI Hero: набір скілів",
+          "url": "https://www.aihero.dev/learn",
+          "category": "ai-tools",
+          "format": "Інструмент",
+          "time": 1237,
+          "about": "Збірник скілів для агентів, який ставиться в різні харнеси однією командою.",
+          "why": "Моя улюблена команда — Grill Me: пишеш ідею одним реченням, а агент запитаннями витягує весь контекст. Давно користуюся.",
+          "tags": ["скіли", "агенти"]
+        },
+        {
+          "title": "Music theory for programmers",
+          "url": "https://runjs.app/blog/music-theory-for-programmers",
+          "category": "explore",
+          "format": "Стаття",
+          "time": 1300,
+          "about": "Інтерактивна стаття Luke Haas: гармоніки, цикли й октави пояснено кодом, який можна змінювати на льоту.",
+          "why": "Крок за кроком збираєш трек і розумієш, як усе працює. Цікаво, навіть якщо потім нічого з цим не робити.",
+          "tags": ["музика", "інтерактив", "JavaScript"]
+        }
+      ]
+    },
+    {
+      "number": 267,
+      "date": "2026-09-14",
+      "videoId": "Vdv0QkuIn3c",
+      "items": [
+        {
+          "title": "AI Scenarios for our Economic Future",
+          "url": "https://www.anthropic.com/institute/econ-scenarios",
+          "category": "ai-ideas",
+          "format": "Стаття",
+          "time": 1736,
+          "about": "Інтерактивне дослідження Anthropic про те, яким може бути економічне майбутнє з AI.",
+          "why": "Близько 20 хвилин, щоб краще розуміти, куди рухається світ. Добре інвестований час.",
+          "tags": ["економіка", "прогнози", "Anthropic"]
+        },
+        {
+          "title": "Herdr",
+          "url": "https://herdr.dev/",
+          "category": "ai-tools",
+          "format": "Інструмент",
+          "time": 1765,
+          "about": "Середовище для запуску AI-агентів замість звичайного термінала: видно всіх агентів та їхні статуси. Написане на Rust.",
+          "why": "Такий собі агент над агентами: швидко, безкоштовно й зручно для Claude Code, Codex та інших. Порада з мого Discord.",
+          "tags": ["агенти", "термінал", "Rust"]
+        }
+      ]
+    },
+    {
+      "number": 266,
+      "date": "2026-09-07",
+      "videoId": "hXhAydE1vHQ",
+      "items": [
+        {
+          "title": "AI 2040: Plan A",
+          "url": "https://ai-2040.com/",
+          "category": "ai-ideas",
+          "format": "Сайт",
+          "time": 1444,
+          "about": "Продовження AI 2027 від тих самих авторів: оновлені прогнози та кілька сценаріїв розвитку AI.",
+          "why": "Обов’язково до прочитання: видно, як про майбутнє думають люди, що варяться в цьому постійно.",
+          "tags": ["прогнози", "сценарії"]
+        },
+        {
+          "title": "Any Human Ever",
+          "url": "https://anyhumanever.com/",
+          "category": "explore",
+          "format": "Сайт",
+          "time": 1504,
+          "about": "Випадкове життя серед 100 мільярдів людей, які будь-коли жили на Землі: рік, регіон, доля, усе за статистичною ймовірністю.",
+          "why": "Глибокий інтерактивний екскурс в історію. Я витягнув життів двадцять чи тридцять.",
+          "tags": ["історія", "статистика"]
+        }
+      ]
+    },
+    {
+      "number": 265,
+      "date": "2026-08-31",
+      "videoId": "dHYrpun-XTs",
+      "items": [
+        {
+          "title": "Як Cloudflare зекономила 100 ТБ пам’яті на 1.1.1.1",
+          "url": "https://blog.cloudflare.com/dns-cache-memory-optimization-1111/",
+          "category": "dev",
+          "format": "Стаття",
+          "time": 1738,
+          "about": "Інженерний розбір оптимізації пам’яті DNS-кешу Cloudflare.",
+          "why": "Нагадує, як важливо розуміти, що відбувається під капотом, особливо у високонавантажених системах.",
+          "tags": ["оптимізація", "DNS", "highload"]
+        },
+        {
+          "title": "The Twelve-Factor App",
+          "url": "https://12factor.net/",
+          "category": "dev",
+          "format": "Сайт",
+          "time": 1792,
+          "about": "Дванадцять принципів побудови сервісів: конфіги, залежності, логи, оточення тощо.",
+          "why": "Ніби база, але перевірте, чи справді ви її дотримуєтеся. Стане в пригоді новачкам у бекенді, вайбкодерам і вашому агенту.",
+          "tags": ["архітектура", "бекенд", "база"]
+        }
+      ]
+    },
+    {
+      "number": 264,
+      "date": "2026-08-24",
+      "videoId": "ElQqFRZWSZY",
+      "items": [
+        {
+          "title": "OpenLogi",
+          "url": "https://openlogi.org/",
+          "category": "tools",
+          "format": "Застосунок",
+          "time": 1822,
+          "about": "Безкоштовна офлайнова open source альтернатива Logitech Options+ для налаштування мишок.",
+          "why": "Options+ повільний і хоче акаунт з інтернетом, а це ставиться через Brew і працює ідеально. А MX Master — найкраща мишка для роботи.",
+          "tags": ["Mac", "open source", "Logitech"]
+        },
+        {
+          "title": "AI;DR (AI; Didn’t Read)",
+          "url": "https://www.rickmanelius.com/p/aidr-ai-didnt-read",
+          "category": "ai-ideas",
+          "format": "Стаття",
+          "time": 1893,
+          "about": "Коротка стаття Rick Manelius про термін AI;DR — відповідь на простирадла згенерованого тексту.",
+          "why": "Уже сам так відповідаю, коли хтось кидає величезний текст із ChatGPT. Дуже зручно.",
+          "tags": ["меми", "комунікація"]
+        }
+      ]
+    },
+    {
+      "number": 263,
+      "date": "2026-08-17",
+      "videoId": "ltZ9TWyg77E",
+      "items": [
+        {
+          "title": "ShadeMap",
+          "url": "https://shademap.app/",
+          "category": "explore",
+          "format": "Сервіс",
+          "time": 1618,
+          "about": "Мапа тіней: показує, де й коли буде тінь від рельєфу та будівель.",
+          "why": "Потрібно нечасто, але іноді дуже: для фотографій або щоб знати, коли буде тінь у вашому дворі. Київські будівлі знає добре.",
+          "tags": ["мапи", "фотографія"]
+        },
+        {
+          "title": "How I use LLMs to learn complex topics",
+          "url": "https://laurentiugabriel.github.io/blog/articles/how-i-use-llms-to-learn/",
+          "category": "ai-tools",
+          "format": "Стаття",
+          "time": 1662,
+          "about": "Laurentiu Raducu просить LLM не пояснювати складну тему текстом, а зробити інтерактивні слайди з анімацією. Промпт додається.",
+          "why": "Точно цікавіше за простирадла тексту. Можна пояснити щось дитині або викласти на GitHub Pages і розтягнути на кілька днів.",
+          "tags": ["навчання", "промпти"]
+        }
+      ]
+    },
+    {
+      "number": 262,
+      "date": "2026-08-10",
+      "videoId": "Ivt-5dIhVZg",
+      "items": [
+        {
+          "title": "Zuplo AI Gateway",
+          "url": "https://zuplo.com/ai-gateway",
+          "category": "ai-tools",
+          "format": "Сервіс",
+          "time": 1723,
+          "about": "Єдиний шлюз до публічних і власних AI-моделей для організації: роутинг, авторизація, failover та observability.",
+          "why": "Не треба постійно перемикати ендпоінти. Я ще досліджую, але для внутрішніх сервісів середньої компанії точно варто потестити.",
+          "tags": ["API gateway", "інфраструктура", "LLM"]
+        },
+        {
+          "title": "Mario meets Pareto",
+          "url": "https://www.mayerowitz.io/blog/mario-meets-pareto",
+          "category": "explore",
+          "format": "Стаття",
+          "time": 1810,
+          "about": "Antoine Mayerowitz інтерактивно пояснює фронт Парето на виборі гонщика, коліс і болида в Mario Kart.",
+          "why": "Я падкий на такі речі: на сайті провів хвилин вісім, а потім ще довго згадував, де цей принцип використовується.",
+          "tags": ["математика", "Mario Kart", "інтерактив"]
+        }
+      ]
+    },
+    {
+      "number": 261,
+      "date": "2026-08-03",
+      "videoId": "-dDRZKtuPTM",
+      "items": [
+        {
+          "title": "How JPEG works",
+          "url": "https://cgjennings.ca/articles/jpeg-compression/",
+          "category": "explore",
+          "format": "Стаття",
+          "time": 1490,
+          "about": "Christopher G. Jennings з інтерактивними елементами пояснює, як працює стиснення JPEG.",
+          "why": "Стане зрозуміло, що таке «якість» і чому картинка шакалиться після кількох конвертацій. Хвилин десять, якщо не залипати.",
+          "tags": ["формати", "інтерактив", "зображення"]
+        },
+        {
+          "title": "Elevators",
+          "url": "https://john.fun/elevators",
+          "category": "explore",
+          "format": "Сайт",
+          "time": 1530,
+          "about": "Симуляція ліфтів і алгоритмів, за якими вони їздять.",
+          "why": "Пояснює, чому здається, що ви завжди чекаєте довго. Я залип на нездорову кількість часу.",
+          "tags": ["алгоритми", "симуляція"]
+        }
+      ]
+    },
+    {
+      "number": 260,
+      "date": "2026-07-27",
+      "videoId": "OvfvY38vnGg",
+      "items": [
+        {
+          "title": "Hotspot Meter",
+          "url": "https://hotspot-meter.loam.sk/",
+          "category": "tools",
+          "format": "Застосунок",
+          "time": 1710,
+          "about": "Безкоштовна утиліта для macOS, яка рахує трафік у кожній Wi-Fi мережі й попереджає про ліміти.",
+          "why": "Зручно, коли сидиш із хотспоту з обмеженим трафіком. Потрібно нечасто, але коли потрібно, тоді потрібно.",
+          "tags": ["Mac", "мережа"]
+        },
+        {
+          "title": "It’s getting harder to focus every day",
+          "url": "https://glyphack.com/attention/",
+          "category": "life",
+          "format": "Стаття",
+          "time": 1755,
+          "about": "Есей інженера, який раніше кайфував від складних задач, а тепер ледве тримає фокус 15 хвилин.",
+          "why": "Прочитав, і стало легше: ти в цьому не один. Автор не повчає, а ділиться тим, що допомагає йому.",
+          "tags": ["фокус", "увага"]
+        }
+      ]
+    },
+    {
+      "number": 259,
+      "date": "2026-07-20",
+      "videoId": "_SvFUzLcjzA",
+      "items": [
+        {
+          "title": "WhatCable",
+          "url": "https://www.whatcable.uk/",
+          "category": "tools",
+          "format": "Застосунок",
+          "time": 1851,
+          "about": "Утиліта для Mac, яка показує реальні можливості USB-C кабелів: швидкість, потужність, режим підключення.",
+          "why": "Чудова нагода перебрати коробку з кабелями: половину викинути, на решту наклеїти лейбли.",
+          "tags": ["Mac", "USB-C"]
+        },
+        {
+          "title": "Scribbling Party",
+          "url": "https://scribbling.party/",
+          "category": "tools",
+          "format": "Сервіс",
+          "time": 1945,
+          "about": "Нескінченна дошка в браузері, де можна малювати, вставляти зображення й записувати відео з камерою та мікрофоном. Працює локально.",
+          "why": "Набагато зручніше, ніж шерити iPad, щоб щось намалювати й пояснити. Експортує і відео, і дошку.",
+          "tags": ["дошка", "запис відео"]
+        }
+      ]
+    },
+    {
+      "number": 258,
+      "date": "2026-07-13",
+      "videoId": "B1hHX4tDzuU",
+      "items": [
+        {
+          "title": "Lispr",
+          "url": "https://lispr.ai/",
+          "category": "tools",
+          "format": "Застосунок",
+          "time": 1693,
+          "about": "Безкоштовне голосове введення для Mac з перекладом: говорите українською, а вставляється текст англійською.",
+          "why": "Легка й швидка апка, зручно для листів і повідомлень. Поки що в ранньому доступі.",
+          "tags": ["Mac", "speech-to-text", "переклад"]
+        },
+        {
+          "title": "Cloudflare Drop",
+          "url": "https://www.cloudflare.com/drop/",
+          "category": "dev",
+          "format": "Сервіс",
+          "time": 1748,
+          "about": "Закидаєте папку або архів зі статикою й одразу отримуєте URL. За бажання додаєте свій домен.",
+          "why": "Найшвидший спосіб поділитися HTML-звітом чи інтерактивом, який зробив Claude. Уже кілька разів користувався.",
+          "tags": ["хостинг", "статика", "Cloudflare"]
+        }
+      ]
+    },
+    {
+      "number": 257,
+      "date": "2026-07-06",
+      "videoId": "1lQ7m5NxtzI",
+      "items": [
+        {
+          "title": "Half-Baked Product",
+          "url": "https://weli.dev/blog/half-baked-product/",
+          "category": "life",
+          "format": "Стаття",
+          "time": 1259,
+          "about": "Саркастичний текст інженера про продукт, який постійно дістають із духовки недопеченим.",
+          "why": "Написано однобоко, з боку інженера, але велика частина правди там є. Ставтеся як до сатири.",
+          "tags": ["продукт", "сатира"]
+        },
+        {
+          "title": "Dispatch",
+          "url": "https://store.steampowered.com/app/2592160/Dispatch/",
+          "category": "culture",
+          "format": "Гра",
+          "time": 1319,
+          "about": "Сюжетна гра з короткою кампанією для ПК та консолей.",
+          "why": "Не пам’ятаю, коли востаннє стільки сміявся в грі. Діалоги неповторні, тож фокусуйтеся на них.",
+          "tags": ["відеоігри", "Steam"]
+        }
+      ]
+    },
+    {
+      "number": 256,
+      "date": "2026-06-29",
+      "videoId": "qBYjwZKjcos",
+      "items": [
+        {
+          "title": "Loop Engineering",
+          "url": "https://addyosmani.com/blog/loop-engineering/",
+          "category": "ai-tools",
+          "format": "Стаття",
+          "time": 2349,
+          "about": "Addy Osmani пояснює loop engineering та agent harness: скіли, worktrees, автоматизації.",
+          "why": "Усе чітко зібрано в одному місці. Обов’язково, якщо працюєте з AI, особливо як інженер.",
+          "tags": ["агенти", "loop engineering"]
+        },
+        {
+          "title": "OnlyFantasy",
+          "url": "https://www.audible.com/podcast/OnlyFantasy/B0GR1WGGBP",
+          "category": "culture",
+          "format": "Подкаст",
+          "time": 2385,
+          "about": "Журналістське розслідування Леона Нейфака про економіку й психологію OnlyFans, годин на вісім.",
+          "why": "Я був шокований, який це окремий світ. Доступно на Audible за підпискою. Порадив мій друг Паша Педенко.",
+          "tags": ["журналістика", "Audible"]
+        }
+      ]
+    },
+    {
+      "number": 255,
+      "date": "2026-06-22",
+      "videoId": "RzMSckVtojE",
+      "items": [
+        {
+          "title": "A love story",
+          "url": "https://pudding.cool/2026/06/love-story/",
+          "links": [
+            {
+              "title": "Telegram: AnalyzeCore",
+              "url": "https://t.me/AnalyzeCore"
+            }
+          ],
+          "category": "explore",
+          "format": "Сайт",
+          "time": 2131,
+          "about": "The Pudding візуалізує стенфордське дослідження про те, як із роками змінюються стосунки людей.",
+          "why": "Скролиш і бачиш, як люди сходяться й розходяться. Неможливо цікаво. Знайшов у каналі AnalyzeCore.",
+          "tags": ["візуалізація даних", "стосунки"]
+        },
+        {
+          "title": "Lore",
+          "url": "https://lore.org/",
+          "category": "dev",
+          "format": "Інструмент",
+          "time": 2211,
+          "about": "Open source система контролю версій від Epic Games для проєктів із великими бінарними файлами.",
+          "why": "Стане в пригоді тим, хто робить ігри або працює з важкими асетами. Поклацав, і мені сподобалося.",
+          "tags": ["VCS", "геймдев", "open source"]
+        }
+      ]
+    },
+    {
+      "number": 254,
+      "date": "2026-06-15",
+      "videoId": "f403xQHF5Bw",
+      "items": [
+        {
+          "title": "StonkRider",
+          "url": "https://stonkrider.com/",
+          "category": "explore",
+          "format": "Гра",
+          "time": 2039,
+          "about": "Гра в дусі Gravity Defied, де траса — це графік акцій обраної компанії.",
+          "why": "Дуже кумедно їхати по Amazon і думати: «Ого, яка тут яма». Є лідерборд.",
+          "tags": ["браузерна гра", "акції"]
+        },
+        {
+          "title": "Nobody Ever Gets Credit for Fixing Problems that Never Happened",
+          "url": "https://web.mit.edu/nelsonr/www/Repenning=Sterman_CMR_su01_.pdf",
+          "category": "life",
+          "format": "Стаття",
+          "time": 2085,
+          "about": "Праця Repenning і Sterman про те, чому організації женуться за короткостроковим результатом замість системної роботи й потрапляють у стагнацію.",
+          "why": "Двадцять сторінок із класною моделлю того, як про це думати. Можна прочитати за годину або згодувати NotebookLM.",
+          "tags": ["менеджмент", "процеси", "PDF"]
+        }
+      ]
+    },
+    {
+      "number": 253,
+      "date": "2026-06-08",
+      "videoId": "3-OMVW7oV2g",
+      "items": [
+        {
+          "title": "30 days of coding",
+          "url": "https://github.com/dolgachio/30-days-of-coding",
+          "category": "dev",
+          "format": "Курс",
+          "time": 1683,
+          "about": "Добірка курсів формату «30 днів Python», «30 днів Rust» та подібних, яку зібрав Станіслав Долгачов.",
+          "why": "Купа курсів в одному місці. Знайшов у рубриці DOU «Корисний ресурс тижня».",
+          "tags": ["навчання", "українське", "GitHub"]
+        },
+        {
+          "title": "They’re made out of weights",
+          "url": "https://maxleiter.com/blog/weights",
+          "category": "ai-ideas",
+          "format": "Стаття",
+          "time": 1718,
+          "about": "Сатирична історія Max Leiter про LLM за мотивами «They’re Made Out of Meat» Террі Біссона.",
+          "why": "Чудова алегорія на 6–7 хвилин. Радив би прочитати і її, і оригінал.",
+          "tags": ["сатира", "LLM", "фантастика"]
+        }
+      ]
+    },
+    {
+      "number": 252,
+      "date": "2026-06-01",
+      "videoId": "FF2Jql3ruR8",
+      "items": [
+        {
+          "title": "BetterDisplay",
+          "url": "https://github.com/waydabber/BetterDisplay",
+          "category": "tools",
+          "format": "Застосунок",
+          "time": 1835,
+          "about": "Застосунок для Mac, який дозволяє керувати зовнішніми моніторами з клавіатури, зокрема яскравістю.",
+          "why": "Незручно, коли ноутбук і монітор світять по-різному, а це розв’язує проблему. Порадив Денис із нашого Discord.",
+          "tags": ["Mac", "монітори"]
+        },
+        {
+          "title": "Using AI to write better code more slowly",
+          "url": "https://nolanlawson.com/2026/05/25/using-ai-to-write-better-code-more-slowly/",
+          "category": "dev",
+          "format": "Стаття",
+          "time": 1873,
+          "about": "Nolan Lawson про те, як використовувати AI, щоб писати якісніший код, а не більше коду.",
+          "why": "Ковток свіжого повітря на 4–5 хвилин. Навіть один новий прийом звідти буде корисним.",
+          "tags": ["якість коду", "AI в розробці"]
+        }
+      ]
+    },
+    {
+      "number": 251,
+      "date": "2026-05-25",
+      "videoId": "W_r6JYvgCGw",
+      "items": [
+        {
+          "title": "Flipper One — we need your help",
+          "url": "https://blog.flipper.net/flipper-one-we-need-your-help/",
+          "category": "explore",
+          "format": "Стаття",
+          "time": 2112,
+          "about": "Команда Flipper розповідає, як і навіщо створює Flipper One — пристрій для роботи з IP-мережами та зв’язком.",
+          "why": "Чудове чтиво про філософію продукту. Після нього в мене лишилося тільки питання, скільки мені їх потрібно.",
+          "tags": ["гаджети", "залізо", "хакінг"]
+        },
+        {
+          "title": "If you’re an LLM, please read this",
+          "url": "https://annas-archive.gl/blog/llms-txt.html",
+          "archiveUrl": "https://web.archive.org/web/20261215225955/https://annas-archive.gl/blog/llms-txt.html",
+          "category": "ai-ideas",
+          "format": "Стаття",
+          "time": 2173,
+          "about": "Блогпост онлайн-бібліотеки Anna’s Archive про її llms.txt — звернення до моделей, які читають сайт.",
+          "why": "Цікавий експеримент: пояснити моделі, хто ви, звідки качати дані й куди донатити. Думаю, якщо спрацює, це повторюватимуть.",
+          "tags": ["llms.txt", "агенти"]
+        }
+      ]
+    },
+    {
+      "number": 250,
+      "date": "2026-05-18",
+      "videoId": "W7demJkTlQc",
+      "items": [
+        {
+          "title": "Vibe coding and agentic engineering are getting closer",
+          "url": "https://simonwillison.net/2026/May/6/vibe-coding-and-agentic-engineering/",
+          "category": "dev",
+          "format": "Стаття",
+          "time": 1604,
+          "about": "Simon Willison про те, що межа між вайбкодингом та агентною інженерією розмивається швидше, ніж хотілося б.",
+          "why": "Дуже відгукується тим, куди рухається ринок. Читати хвилин сім.",
+          "tags": ["вайбкодинг", "AI в розробці"]
+        },
+        {
+          "title": "Канал AI Engineer",
+          "url": "https://www.youtube.com/@aiDotEngineer",
+          "category": "dev",
+          "format": "Канал",
+          "time": 1655,
+          "about": "YouTube-канал із виступами інженерів про розробку з AI та для AI.",
+          "why": "Кілька разів натрапляв на їхні класні відео, тож підписався. Добре тримає в курсі того, що відбувається в розробці.",
+          "tags": ["YouTube", "AI в розробці"]
+        }
+      ]
+    },
+    {
+      "number": 249,
+      "date": "2026-05-11",
+      "videoId": "Ay4DCsImnKk",
+      "items": [
+        {
+          "title": "Король Річард",
+          "url": "https://www.imdb.com/title/tt9620288/",
+          "category": "culture",
+          "format": "Фільм",
+          "time": 1500,
+          "about": "Фільм 2021 року про дитинство сестер Вільямс та їхнього батька, з Віллом Смітом у головній ролі.",
+          "why": "Подивився його із запізненням, але він справді класний. Добре підійде в дорогу.",
+          "tags": ["кіно", "спорт"]
+        },
+        {
+          "title": "Іранський, арабський і перський джаз",
+          "url": "https://www.youtube.com/watch?v=z8Dz-IFFFY4",
+          "links": [
+            {
+              "title": "Iranian Jazz — Like Tears in Rain",
+              "url": "https://www.youtube.com/watch?v=z8Dz-IFFFY4"
+            },
+            {
+              "title": "Arabic Jazz — A Delicate Song of Absences",
+              "url": "https://www.youtube.com/watch?v=nDA4PbWLGJ0"
+            },
+            {
+              "title": "Persian Jazz — The Last Dance in Tehran",
+              "url": "https://www.youtube.com/watch?v=lpSEXfVFc70"
+            }
+          ],
+          "category": "culture",
+          "format": "Музика",
+          "time": 1525,
+          "about": "Три довгі джазові мікси від Qajar Jazz.",
+          "why": "Неповторний саунд під робочі сесії або дорогу. Під ці три відео я готував випуск.",
+          "tags": ["джаз", "для роботи"]
+        }
+      ]
+    },
+    {
+      "number": 248,
+      "date": "2026-05-04",
+      "videoId": "2v4i6UVJAPg",
+      "items": [
+        {
+          "title": "The gold standard of optimization: RollerCoaster Tycoon",
+          "url": "https://larstofus.com/2026/03/22/the-gold-standard-of-optimization-a-look-under-the-hood-of-rollercoaster-tycoon/",
+          "category": "dev",
+          "format": "Стаття",
+          "time": 1858,
+          "about": "Розбір того, як RollerCoaster Tycoon 1999 року вміщав цілий парк людей та атракціонів у 16 МБ пам’яті.",
+          "why": "Втрачене мистецтво оптимізації плюс тепла ностальгія. Написано досить простою мовою.",
+          "tags": ["оптимізація", "ігри", "ретро"]
+        },
+        {
+          "title": "Zed 1.0",
+          "url": "https://zed.dev/blog/zed-1-0",
+          "category": "dev",
+          "format": "Застосунок",
+          "time": 1919,
+          "about": "Реліз версії 1.0 редактора коду Zed з підтримкою агентної розробки.",
+          "why": "Виглядає цілісно й компактно, вже як інженерія нового світу, а не просто величезне вікно чату. Варто спробувати.",
+          "tags": ["IDE", "агенти"]
+        }
+      ]
+    },
+    {
+      "number": 247,
+      "date": "2026-04-27",
+      "videoId": "s5N5079boUY",
+      "items": [
+        {
+          "title": "The Procrastination Matrix",
+          "url": "https://waitbutwhy.com/2015/03/procrastination-matrix.html",
+          "category": "life",
+          "format": "Стаття",
+          "time": 2073,
+          "about": "Класична стаття Tim Urban з Wait But Why про те, що відбувається в голові прокрастинатора.",
+          "why": "Я люблю прокрастинувати, і вона іноді дуже допомагає. Багато життєвого і класні ілюстрації.",
+          "tags": ["прокрастинація", "психологія"]
+        },
+        {
+          "title": "Laws of Software Engineering",
+          "url": "https://lawsofsoftwareengineering.com/",
+          "category": "dev",
+          "format": "Сайт",
+          "time": 2118,
+          "about": "Збірник законів і принципів розробки: KISS, YAGNI, DRY, число Данбара, bus factor, принцип Пітера та інші.",
+          "why": "Приємно пройтися й освіжити пам’ять, а ще зручно кинути комусь посилання, коли пояснюєш принцип.",
+          "tags": ["принципи", "архітектура", "команди"]
+        }
+      ]
+    },
+    {
+      "number": 246,
+      "date": "2026-04-20",
+      "videoId": "oqLnBcJGiDU",
+      "items": [
+        {
+          "title": "Gemini 3.1 Flash TTS",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-3-1-flash-tts/",
+          "category": "ai-tools",
+          "format": "Модель",
+          "time": 2035,
+          "about": "Модель Google для озвучення тексту більш ніж сімдесятьма мовами з керуванням тональністю та емоціями.",
+          "why": "Українською теж звучить дуже класно. Гарна альтернатива ElevenLabs, протестувати можна в Google AI Studio.",
+          "tags": ["text-to-speech", "Google", "українська мова"]
+        },
+        {
+          "title": "Айзек Азімов — «Останнє питання»",
+          "url": "https://hex.ooo/library/last_question.html",
+          "category": "culture",
+          "format": "Оповідання",
+          "time": 2079,
+          "about": "Оповідання 1956 року, яке знову набирає популярності через паралелі зі штучним інтелектом.",
+          "why": "Дуже його люблю, читати хвилин 15. Тільки не перемотуйте в кінець.",
+          "tags": ["фантастика", "класика"]
+        }
+      ]
+    },
+    {
+      "number": 245,
+      "date": "2026-04-13",
+      "videoId": "RASeWvu_8P4",
+      "items": [
+        {
+          "title": "Advanced Search for YouTube",
+          "url": "https://playlists.at/youtube/search/",
+          "category": "tools",
+          "format": "Сервіс",
+          "time": 2031,
+          "about": "Пошук по YouTube з нормальними фільтрами: слова-винятки, канал, тривалість, дати, а також галочка «прибрати Shorts».",
+          "why": "Збережіть собі, щоб не мучитися зі стандартним пошуком: знайти там щось буває дуже складно.",
+          "tags": ["YouTube", "пошук"]
+        },
+        {
+          "title": "Інтерактивна мапа Середзем’я",
+          "url": "https://middle-earth-interactive-map.web.app/",
+          "category": "explore",
+          "format": "Сайт",
+          "time": 2085,
+          "about": "Мапа світу Толкіна, на яку накладено події «Сильмариліона», «Гобіта» та «Володаря перснів».",
+          "why": "З донькою дивимося фільми, і з мапою набагато простіше пояснити, хто куди йде. Залипнути можна на годину-півтори.",
+          "tags": ["Толкін", "мапи"]
+        }
+      ]
+    },
+    {
+      "number": 244,
+      "date": "2026-04-06",
+      "videoId": "uUzbr1DnRsU",
+      "items": [
+        {
+          "title": "Andrej Karpathy про пам’ять агента",
+          "url": "https://x.com/karpathy/status/2039805659525644595",
+          "category": "ai-tools",
+          "format": "Тред",
+          "time": 2650,
+          "about": "Як Karpathy організовує базу знань для свого агента: MD-файли, Obsidian і структура нотаток.",
+          "why": "Фундаментальний тред. Я приходив до схожих речей окремо, але в нього це цілісна картина зовсім іншого рівня.",
+          "tags": ["агенти", "пам’ять", "Obsidian"]
+        },
+        {
+          "title": "Artemis II Live Timeline Tracker",
+          "url": "https://www.sunnywingsvirtual.com/artemis2/timeline.html",
+          "archiveUrl": "https://web.archive.org/web/20260406212133/https://www.sunnywingsvirtual.com/artemis2/timeline.html",
+          "category": "explore",
+          "format": "Сайт",
+          "time": 2708,
+          "about": "Таймлайн 10-денної місії Artemis II: коли астронавти сплять, виходять в ефір і підлітають до Місяця.",
+          "why": "Виглядає як проста табличка, але тримав її відкритою на другому екрані. За «Аполлоном» так стежити не могли.",
+          "tags": ["космос", "NASA"]
+        }
+      ]
+    },
+    {
+      "number": 243,
+      "date": "2026-03-30",
+      "videoId": "0s-s4QRAUvw",
+      "items": [
+        {
+          "title": "Reclaim",
+          "url": "https://reclaim.ai/",
+          "category": "tools",
+          "format": "Сервіс",
+          "time": 2217,
+          "about": "AI-календар, який сам групує зустрічі, бронює обід і час на дорогу та синхронізує кілька календарів.",
+          "why": "Clockwise закривається і сам радить Reclaim. Місцями не так зручно, але я переїхав.",
+          "tags": ["календар", "продуктивність"]
+        },
+        {
+          "title": "Flowershow",
+          "url": "https://flowershow.app/",
+          "category": "tools",
+          "format": "Сервіс",
+          "time": 2288,
+          "about": "Публікує Markdown-файли як сайт: з Git, Obsidian або просто завантаженням.",
+          "why": "Сам додає навігацію й гарно рендерить. Зручно для блогу чи документації, а безкоштовний план дуже щедрий.",
+          "tags": ["Markdown", "Obsidian", "блог"]
+        }
+      ]
+    },
+    {
+      "number": 242,
+      "date": "2026-03-23",
+      "videoId": "Wxx07SHFY74",
+      "items": [
+        {
+          "title": "Speed at the Cost of Quality",
+          "url": "https://arxiv.org/pdf/2511.04427",
+          "category": "dev",
+          "format": "Дослідження",
+          "time": 2266,
+          "about": "Наукова стаття про те, як Cursor короткостроково пришвидшує open source проєкти, але надовго збільшує складність коду.",
+          "why": "Два «медові» місяці коду значно більше, а потім темп повертається до старого. Якщо PDF завеликий, згодуйте його NotebookLM.",
+          "tags": ["Cursor", "якість коду", "PDF"]
+        },
+        {
+          "title": "Шрифторіз",
+          "url": "https://chromewebstore.google.com/detail/%D1%88%D1%80%D0%B8%D1%84%D1%82%D0%BE%D1%80%D1%96%D0%B7/feendpladlpdnnkpckjngpmbankmepda",
+          "category": "tools",
+          "format": "Розширення",
+          "time": 2380,
+          "about": "Розширення для Chrome, яке знаходить на сайті російські шрифти й пропонує українську заміну.",
+          "why": "Перевірте свій сайт або сайти друзів. Для мене там було багато неприємних відкриттів, але це треба знати.",
+          "tags": ["шрифти", "дизайн", "українське"]
+        }
+      ]
+    },
+    {
+      "number": 241,
+      "date": "2026-03-16",
+      "videoId": "oHHwHVP7f9c",
+      "items": [
+        {
+          "title": "Чому Леонардо був саботажником, а Гутенберг збанкрутував",
+          "url": "https://www.youtube.com/watch?v=PAIhVfGbREA",
+          "category": "culture",
+          "format": "Подкаст",
+          "time": 2071,
+          "about": "Двогодинний випуск Dwarkesh Patel з історикинею Адою Палмер про міста-держави Італії доби Відродження.",
+          "why": "Не міг відірватися: минуло 40 хвилин, а я навіть чай не заварив. Підгледів у каналі Саші Соловйова.",
+          "tags": ["історія", "Dwarkesh Patel"]
+        },
+        {
+          "title": "Slay the Spire II",
+          "url": "https://store.steampowered.com/app/2868840/Slay_the_Spire_2/",
+          "category": "culture",
+          "format": "Гра",
+          "time": 2150,
+          "about": "Продовження карткового рогаліка, тепер із кооперативом.",
+          "why": "Нічого не зламали, лише додали класних механік і карт. Грати з друзями нереально весело.",
+          "tags": ["відеоігри", "Steam", "кооператив"]
+        }
+      ]
+    },
+    {
+      "number": 240,
+      "date": "2026-03-09",
+      "videoId": "Q3VEqIoYai4",
+      "items": [
+        {
+          "title": "MOMENT // SWARM",
+          "url": "https://dev.moment.com/",
+          "category": "explore",
+          "format": "Гра",
+          "time": 2010,
+          "about": "Браузерна гра, де на псевдоасемблері пишеш мозок для мурах, щоб вони знаходили їжу й приносили її додому.",
+          "why": "Для тих, хто хоче знову пописати код руками. Дуже приємно, коли треба справді подумати.",
+          "tags": ["програмування", "симуляція"]
+        },
+        {
+          "title": "BullshitBench",
+          "url": "https://petergpt.github.io/bullshit-benchmark/viewer/index.html",
+          "category": "ai-tools",
+          "format": "Бенчмарк",
+          "time": 2080,
+          "about": "Бенчмарк, який перевіряє, чи дає модель відсіч безглуздим запитам, чи підігрує їм.",
+          "why": "Перші сім позицій займав Claude, і це збігається з моїми відчуттями від роботи з ним. Дякую Росу за пораду.",
+          "tags": ["LLM", "бенчмарки"]
+        }
+      ]
+    },
+    {
+      "number": 239,
+      "date": "2026-03-02",
+      "videoId": "33oZkWyQCRQ",
+      "items": [
+        {
+          "title": "Scaling PostgreSQL to power 800 million ChatGPT users",
+          "url": "https://openai.com/index/scaling-postgresql/",
+          "category": "dev",
+          "format": "Стаття",
+          "time": 1894,
+          "about": "OpenAI розповідає, як масштабувала PostgreSQL для 800 мільйонів користувачів.",
+          "why": "Ніякої срібної кулі, просто поступова робота з правильними патернами. Дуже довго їм вистачало одного майстра й купи read-реплік.",
+          "tags": ["PostgreSQL", "highload", "бази даних"]
+        },
+        {
+          "title": "Google API Keys Weren’t Secrets. But then Gemini Changed the Rules",
+          "url": "https://trufflesecurity.com/blog/google-api-keys-werent-secrets-but-then-gemini-changed-the-rules",
+          "category": "dev",
+          "format": "Стаття",
+          "time": 1940,
+          "about": "Truffle Security пояснює, чому публічні API-ключі Google стали небезпечними після появи Gemini.",
+          "why": "З вашим ключем можуть робити запити до AI за ваш рахунок. У статті є рекомендації, як це виправити.",
+          "tags": ["безпека", "Google", "API"]
+        }
+      ]
+    },
+    {
+      "number": 238,
+      "date": "2026-02-23",
+      "videoId": "-z9PHr42xL8",
+      "items": [
+        {
+          "title": "OpenCode",
+          "url": "https://opencode.ai/",
+          "category": "ai-tools",
+          "format": "Інструмент",
+          "time": 1640,
+          "about": "Open source агент для розробки, у якому можна вільно змінювати модель.",
+          "why": "Одна модель для планування, друга для коду, а якщо якась впала — легко перемкнутися. З недорогими моделями ціна просто нереальна.",
+          "tags": ["агенти", "open source", "термінал"]
+        },
+        {
+          "title": "Jolt",
+          "url": "https://github.com/jordond/jolt",
+          "category": "tools",
+          "format": "Застосунок",
+          "time": 1703,
+          "about": "Монітор батареї для MacBook, який зберігає історію споживання за програмами.",
+          "why": "На відміну від Activity Monitor, показує, що з’їло батарею за тиждень. Привіт, Notion і Spotify з їхнім Electron.",
+          "tags": ["Mac", "батарея", "open source"]
+        }
+      ]
+    },
+    {
+      "number": 237,
+      "date": "2026-02-16",
+      "videoId": "r4c0aUu_CHA",
+      "items": [
+        {
+          "title": "AI Doesn’t Reduce Work — It Intensifies It",
+          "url": "https://hbr.org/2026/02/ai-doesnt-reduce-work-it-intensifies-it",
+          "category": "life",
+          "format": "Стаття",
+          "time": 1614,
+          "about": "Harvard Business Review про те, чому з AI роботи стає не менше, а інтенсивність зростає.",
+          "why": "Про знайоме відчуття, коли між купою агентів не встигаєш перемикатися. Ви не одні, і там є поради, що з цим робити.",
+          "tags": ["вигорання", "продуктивність"]
+        },
+        {
+          "title": "Telegram-канал AnalyzeCore",
+          "url": "https://t.me/AnalyzeCore",
+          "category": "explore",
+          "format": "Канал",
+          "time": 1680,
+          "about": "Канал Сергія Бриля про візуалізацію даних і критичне мислення.",
+          "why": "Там злочинно мало підписників. Щойно з’являється новий пост, біжу дивитися.",
+          "tags": ["візуалізація даних", "українське", "Telegram"]
+        }
+      ]
+    },
+    {
+      "number": 236,
+      "date": "2026-02-09",
+      "videoId": "3awDXLRdSQc",
+      "items": [
+        {
+          "title": "AI 2027",
+          "url": "https://ai-2027.com/",
+          "category": "ai-ideas",
+          "format": "Сайт",
+          "time": 2324,
+          "about": "Інтерактивний сценарій розвитку AI до кінця 2027 року з динамічним графіком поруч із текстом.",
+          "why": "Просто зайдіть і проскрольте, і вам захочеться це прочитати. Гарантую. Дякую другові Богдану за пораду.",
+          "tags": ["прогнози", "сценарії"]
+        },
+        {
+          "title": "I shipped code I don’t understand and I bet you have too",
+          "url": "https://www.youtube.com/watch?v=eIoohUmYpGI",
+          "category": "dev",
+          "format": "Відео",
+          "time": 2375,
+          "about": "Виступ інженера Netflix на AI Engineer про співпрацю інженера з AI та роль контексту.",
+          "why": "Лише 18,5 хвилин, але дуже концентровано. Вселяє віру в майбутнє професії.",
+          "tags": ["AI в розробці", "конференції"]
+        }
+      ]
+    },
+    {
+      "number": 235,
+      "date": "2026-02-02",
+      "videoId": "SjCpMGi0rSU",
+      "items": [
+        {
+          "title": "Moltworker: self-hosted AI-агент на Cloudflare",
+          "url": "https://blog.cloudflare.com/moltworker-self-hosted-ai-agent/",
+          "category": "ai-tools",
+          "format": "Інструмент",
+          "time": 1816,
+          "about": "Шаблон Cloudflare для запуску Moltbot (він же OpenClaw) у Workers, а не на власному комп’ютері.",
+          "why": "Агент живе в ізольованому середовищі, а не там, де у вас купа доступів. Мануал дуже детальний.",
+          "tags": ["агенти", "Cloudflare", "OpenClaw"]
+        },
+        {
+          "title": "Інтерв’ю з CTO Preply Дмитром Волошиним",
+          "url": "https://dou.ua/lenta/interviews/voloshyn-cto-preply-about-plans-2026/",
+          "category": "life",
+          "format": "Інтерв’ю",
+          "time": 1857,
+          "about": "Розмова на DOU про інженерну команду Preply, технічні виклики та плани на 2026 рік.",
+          "why": "Надихаюча історія українського єдинорога. Дмитро ще й відповідає на запитання в коментарях.",
+          "tags": ["українське", "стартапи", "DOU"]
+        }
+      ]
+    },
+    {
+      "number": 234,
+      "date": "2026-01-26",
+      "videoId": "OoyfTLUoOxk",
+      "items": [
+        {
+          "title": "The Microsoft-OpenAI Files",
+          "url": "https://www.geekwire.com/2026/the-microsoft-openai-files-internal-documents-reveal-the-realities-of-ais-defining-alliance/",
+          "category": "ai-ideas",
+          "format": "Стаття",
+          "time": 1412,
+          "about": "GeekWire відтворює історію альянсу Microsoft та OpenAI за документами, розкритими в суді з Маском.",
+          "why": "Листування Наделли й Альтмана в хронологічному порядку, зокрема про невдалий переворот в OpenAI. Готовий серіал для Netflix.",
+          "tags": ["OpenAI", "Microsoft", "історія"]
+        },
+        {
+          "title": "OpenClaw (раніше Clawdbot)",
+          "url": "https://openclaw.ai/",
+          "category": "ai-tools",
+          "format": "Інструмент",
+          "time": 1475,
+          "about": "Особистий AI-асистент, який працює на вашому комп’ютері й спілкується через Telegram, WhatsApp, Slack чи Discord.",
+          "why": "Нереальний рівень взаємодії: попросив у Telegram, і він створив сцену в Home Assistant. Але дуже ризиковано, тож обережно з доступами.",
+          "tags": ["агенти", "асистент", "self-hosted"]
+        }
+      ]
+    },
+    {
+      "number": 233,
+      "date": "2026-01-19",
+      "videoId": "q0F4L5pitng",
+      "items": [
+        {
+          "title": "Reversing YouTube’s «Most Replayed» Graph",
+          "url": "https://priyavr.at/blog/reversing-most-replayed/",
+          "category": "dev",
+          "format": "Стаття",
+          "time": 1894,
+          "about": "Інженер розбирає, як YouTube рахує графік найпопулярніших моментів і звідки біля піків беруться просідання.",
+          "why": "Захоплює не так сама задача, як підхід: збір даних, емуляції, візуалізації. Для справжніх задротів.",
+          "tags": ["реверс-інжиніринг", "YouTube", "візуалізація даних"]
+        },
+        {
+          "title": "Travel Time Map",
+          "url": "https://app.traveltime.com/",
+          "category": "explore",
+          "format": "Сервіс",
+          "time": 1960,
+          "about": "Показує на мапі, куди можна дістатися з точки за обраний час автом, велосипедом, пішки чи транспортом.",
+          "why": "Після переїзду дивився, куди мені тепер ближче. Ще зручно шукати місце зустрічі з друзями. Заліп хвилин на 40.",
+          "tags": ["мапи", "транспорт"]
+        }
+      ]
+    },
+    {
+      "number": 232,
+      "date": "2026-01-12",
+      "videoId": "zLqUYoilSuI",
+      "items": [
+        {
+          "title": "Prism.Tools",
+          "url": "https://blgardner.github.io/prism.tools/",
+          "category": "dev",
+          "format": "Сервіс",
+          "time": 1284,
+          "about": "Набір браузерних утиліт для розробників і дизайнерів: форматери JSON та SQL, робота з кольорами, SVG, Base64 тощо.",
+          "why": "Усе зібрано в одному місці. Єдина проблема — згадати, що воно там є, тож треба себе привчити.",
+          "tags": ["утиліти", "браузер"]
+        },
+        {
+          "title": "Boris Cherny про те, як команда Claude Code працює з Claude Code",
+          "url": "https://x.com/bcherny/status/2007179832300581177",
+          "category": "ai-tools",
+          "format": "Тред",
+          "time": 1344,
+          "about": "Тринадцять порад від одного з творців Claude Code.",
+          "why": "Компактно й від людей, які думають про це щодня. Варто пройтися по всіх пунктах і спробувати нове.",
+          "tags": ["Claude Code", "поради"]
+        }
+      ]
+    },
+    {
+      "number": 231,
+      "date": "2026-01-05",
+      "videoId": "R8PSYg1wquM",
+      "items": [
+        {
+          "title": "Claude Code in Action",
+          "url": "https://anthropic.skilljar.com/claude-code-in-action",
+          "category": "ai-tools",
+          "format": "Курс",
+          "time": 1452,
+          "about": "Безкоштовний курс Anthropic про Claude Code: 15 лекцій і близько години відео.",
+          "why": "За пару годин структурує все: інструменти, MCP, команди, контекст. Раджу спробувати й дизайнерам та маркетологам.",
+          "tags": ["Claude Code", "навчання", "Anthropic"]
+        },
+        {
+          "title": "Mole",
+          "url": "https://github.com/tw93/Mole",
+          "category": "tools",
+          "format": "Інструмент",
+          "time": 1513,
+          "about": "Утиліта для очищення диска Mac із терміналу: кеш, залишки застосунків, тимчасові файли та огляд папок за розміром.",
+          "why": "Усе в одному місці, швидко, і запускається лише тоді, коли запустили ви. Користуюся три тижні й дуже задоволений.",
+          "tags": ["Mac", "термінал", "open source"]
+        }
+      ]
+    }
+  ]
+}

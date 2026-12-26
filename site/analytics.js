@@ -1,18 +1,6 @@
-// Google Analytics without cookies: nothing is stored on the device, so every page load counts as a new user.
+// Google Analytics, only on the live site.
 if (location.hostname === 'rec.jenko.online') {
   const ID = 'G-CVEFYPPJVH';
-  // gtag.js has no working option to skip cookies and sends nothing if they fail, so keep them in memory only.
-  const jar = new Map();
-  Object.defineProperty(document, 'cookie', {
-    get: () => [...jar].map(([name, value]) => `${name}=${value}`).join('; '),
-    set: (cookie) => {
-      const [pair, ...attributes] = String(cookie).split(';');
-      const [name, ...value] = pair.trim().split('=');
-      const expires = attributes.map((attribute) => attribute.trim().match(/^expires=(.+)/i)?.[1]).find(Boolean);
-      if (expires && Date.parse(expires) <= Date.now()) jar.delete(name);
-      else jar.set(name, value.join('='));
-    },
-  });
   window.dataLayer = [];
   // gtag.js expects the arguments object itself, not an array.
   window.gtag = function () { dataLayer.push(arguments); };

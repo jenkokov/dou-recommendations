@@ -13,6 +13,8 @@ const searchText = new Map(items.map((item) => {
   const why = item.querySelector('.why')?.lastChild.textContent ?? '';
   return [item, [`#${item.id.split('-')[0]}`, ...parts, why].join(' ').toLowerCase()];
 }));
+// Taken before gtag.js wraps it, so typing in the search box is not counted as page views.
+const replaceState = history.replaceState.bind(history);
 let category = '';
 
 function apply() {
@@ -32,7 +34,7 @@ function apply() {
   if (input.value.trim()) params.set('q', input.value.trim());
   if (category) params.set('c', category);
   const query = params.size ? `?${params}` : location.pathname;
-  history.replaceState(null, '', query + (params.size ? '' : location.hash));
+  replaceState(null, '', query + (params.size ? '' : location.hash));
 }
 
 input.addEventListener('input', apply);

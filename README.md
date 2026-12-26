@@ -39,6 +39,10 @@ Descriptions are short paraphrases based on auto-generated captions, not quotes.
 
 `data/banner.json` controls the strip at the top of the page: `text`, `action` (the link label), `url` and an optional `until`, the last day to show it (Kyiv time). To remove the banner, replace the file contents with `null`.
 
+## Analytics
+
+`site/analytics.js` loads Google Analytics on rec.jenko.online only, without cookies. Besides page views it sends `search` and `select_content` with `content_type` set to `recommendation`, `episode`, `banner` or `random`.
+
 ## Development
 
 You need Node.js 24 or later, and `yt-dlp` for `transcript`. There are no npm dependencies.

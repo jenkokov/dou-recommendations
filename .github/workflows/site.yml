@@ -5,7 +5,7 @@ on:
     branches: [main]
   schedule:
     # Episodes come out on Mondays at 13:00 Kyiv time.
-    - cron: '15 13 * * 1'
+    - cron: '5 13 * * 1'
       timezone: Europe/Kyiv
   workflow_dispatch:
 

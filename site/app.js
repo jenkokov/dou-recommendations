@@ -3,13 +3,19 @@ const status = document.querySelector('#status');
 const chips = [...document.querySelectorAll('.chip')];
 const items = [...document.querySelectorAll('.item')];
 const episodes = [...document.querySelectorAll('.episode')];
+const searchText = new Map(items.map((item) => {
+  const parts = [...item.querySelectorAll('.meta, h3, p:not([class]), .links li, .tag')].map((element) => element.textContent);
+  // The last node skips the "Чому раджу:" label, which every card has.
+  const why = item.querySelector('.why')?.lastChild.textContent ?? '';
+  return [item, [`#${item.id.split('-')[0]}`, ...parts, why].join(' ').toLowerCase()];
+}));
 let category = '';
 
 function apply() {
   const words = input.value.toLowerCase().split(/\s+/).filter(Boolean);
   let shown = 0;
   for (const item of items) {
-    const match = (!category || item.dataset.category === category) && words.every((word) => item.dataset.search.includes(word));
+    const match = (!category || item.dataset.category === category) && words.every((word) => searchText.get(item).includes(word));
     item.hidden = !match;
     if (match) shown += 1;
   }

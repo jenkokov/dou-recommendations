@@ -17,9 +17,7 @@ function renderItem(item, episode, index, categories) {
     + (item.archiveUrl ? ' <span class="archived">Архівна копія</span>' : '');
   const title = mainUrl(item) ? `<a href="${esc(mainUrl(item))}" target="_blank" rel="noopener">${esc(item.title)}</a>` : esc(item.title);
   const links = (item.links ?? []).map((l) => `<li><a href="${esc(l.url)}" target="_blank" rel="noopener">${esc(l.title)}</a></li>`).join('');
-  const search = [item.title, item.about, item.why, item.format, categories[item.category], ...(item.tags ?? []), `#${episode.number}`]
-    .filter(Boolean).join(' ').toLowerCase();
-  return `<article class="item" id="${episode.number}-${index + 1}" data-category="${esc(item.category ?? '')}" data-search="${esc(search)}">
+  return `<article class="item" id="${episode.number}-${index + 1}" data-category="${esc(item.category ?? '')}">
 ${meta ? `<p class="meta">${meta}</p>` : ''}
 <h3>${title}</h3>
 ${item.about ? `<p>${esc(item.about)}</p>` : ''}

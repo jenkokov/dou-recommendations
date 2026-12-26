@@ -41,7 +41,7 @@ Descriptions are short paraphrases based on auto-generated captions, not quotes.
 
 ## Analytics
 
-`site/analytics.js` loads Google Analytics on rec.jenko.online only, with its standard cookies and without ad features. Besides page views it sends `search` and `select_content` with `content_type` set to `recommendation`, `episode`, `banner` or `random`.
+`site/analytics.js` loads Google Analytics through Tag Manager on rec.jenko.online only, with its standard cookies and without ad features. Besides page views it sends `search` and `select_content` with `content_type` set to `recommendation`, `episode`, `banner` or `random`.
 
 ## Development
 

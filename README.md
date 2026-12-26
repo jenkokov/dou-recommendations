@@ -46,7 +46,7 @@ npm run sync               # adds new episodes
 npm run transcript -- 281  # prints what was said about an episode's recommendations
 ```
 
-Found a dead link or a mistake? Open an issue or a pull request.
+Found a dead link or a mistake? See [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## License
 

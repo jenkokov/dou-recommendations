@@ -2,14 +2,14 @@
 
 Everything Yevhen Kovalevskyi has recommended on [DOU News](https://www.youtube.com/@DOU_youtube), a weekly Ukrainian tech news show: a searchable site plus Markdown and JSON for AI agents.
 
-**Site:** https://jenkokov.github.io/dou-recommendations/
+**Site:** https://rec.jenko.online/
 
 The content is in Ukrainian. Code, issues and pull requests are in English.
 
 ## For agents
 
-- [recommendations.md](https://jenkokov.github.io/dou-recommendations/recommendations.md): grouped by category, with descriptions, tags and links to the moment in the video
-- [recommendations.json](https://jenkokov.github.io/dou-recommendations/recommendations.json): the same data, structured
+- [recommendations.md](https://rec.jenko.online/recommendations.md): grouped by category, with descriptions, tags and links to the moment in the video
+- [recommendations.json](https://rec.jenko.online/recommendations.json): the same data, structured
 
 Descriptions are short paraphrases based on auto-generated captions, not quotes.
 

@@ -66,7 +66,7 @@ export function renderMarkdown({ categories, episodes }) {
     '',
     `Оновлено за випуском #${episodes[0].number} від ${episodes[0].date}. Усього рекомендацій: ${entries.length}.`,
     'Описи — стислий переказ сказаного у відео, а не дослівні цитати. Ті самі дані в JSON: recommendations.json.',
-    'Ліцензія: CC BY 4.0. Автор: Євген Ковалевський, DOU News, https://jenkokov.github.io/dou-recommendations/',
+    'Ліцензія: CC BY 4.0. Автор: Євген Ковалевський, DOU News, https://rec.jenko.online/',
   ];
   for (const [id, label] of groups) {
     const group = entries.filter(({ item }) => item.category === id);

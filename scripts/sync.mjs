@@ -4,7 +4,7 @@ import { readData, writeData } from './data.mjs';
 
 const FEED = 'https://www.youtube.com/feeds/videos.xml?channel_id=UC6If-LcFxUDJhgL9dmB8oMA';
 // This project's own links, in case an episode mentions the site itself.
-const OWN_LINK = /^https:\/\/(?:jenkokov\.github\.io|github\.com\/jenkokov)\/dou-recommendations(?:[/?#]|$)/i;
+const OWN_LINK = /^https?:\/\/(?:rec\.jenko\.online|(?:jenkokov\.github\.io|github\.com\/jenkokov)\/dou-recommendations)(?:[/?#]|$)/i;
 const ENTITIES = { lt: '<', gt: '>', quot: '"', apos: "'", '#39': "'", amp: '&' };
 
 const decode = (text) => text.replace(/&(lt|gt|quot|apos|#39|amp);/g, (_, name) => ENTITIES[name]);

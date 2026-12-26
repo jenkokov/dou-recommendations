@@ -55,7 +55,7 @@ test('sync adds only unknown episodes that have recommendations', () => {
 });
 
 test('sync skips links to this project', () => {
-  const description = '1:00 Рекомендації:\nСайт https://jenkokov.github.io/dou-recommendations/\nРепо https://github.com/jenkokov/dou-recommendations\nX https://x.com/';
+  const description = '1:00 Рекомендації:\nНовий сайт https://rec.jenko.online\nСайт https://jenkokov.github.io/dou-recommendations/\nРепо https://github.com/jenkokov/dou-recommendations\nX https://x.com/';
   const [episode] = newEpisodes([{ videoId: 'aaaaaaaaaaa', title: 'DOU News #282', date: '2026-12-28', description }], new Set());
   assert.deepEqual(episode.items.map((item) => item.title), ['X']);
 });

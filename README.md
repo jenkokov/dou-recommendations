@@ -48,6 +48,8 @@ npm run transcript -- 281  # prints what was said about an episode's recommendat
 
 Found a dead link or a mistake? Open an issue or a pull request.
 
-## Credits
+## License
 
-The site uses [Fixel](https://github.com/MacPaw/Fixel) by MacPaw, licensed under the [OFL](site/fonts/OFL.txt).
+- Code: [MIT](LICENSE)
+- Recommendations, meaning `data/` and the generated `recommendations.md` and `recommendations.json`: [CC BY 4.0](data/LICENSE). Credit "Yevhen Kovalevskyi, DOU News" with a link to the site.
+- [Fixel](https://github.com/MacPaw/Fixel) font by MacPaw: [OFL](site/fonts/OFL.txt)

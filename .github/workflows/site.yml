@@ -7,6 +7,9 @@ on:
     # Episodes come out on Mondays at 13:00 Kyiv time.
     - cron: '5 13 * * 1'
       timezone: Europe/Kyiv
+    # Fallback in case the episode or the feed is late.
+    - cron: '5 14 * * 1'
+      timezone: Europe/Kyiv
   workflow_dispatch:
 
 concurrency:

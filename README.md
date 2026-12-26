@@ -16,7 +16,7 @@ Descriptions are short paraphrases based on auto-generated captions, not quotes.
 ## How it works
 
 1. Each episode's YouTube description lists its recommendations under a `Рекомендації:` heading, one `Name — link` per line.
-2. Every Monday at 13:05 Kyiv time, GitHub Actions reads the channel's RSS feed, adds any new episode to `data/recommendations.json` and deploys the site. To run it sooner, go to Actions → Site → Run workflow.
+2. Every Monday at 13:05 Kyiv time, and again at 14:05 as a fallback, GitHub Actions reads the channel's RSS feed, adds any new episode to `data/recommendations.json` and deploys the site. To run it sooner, go to Actions → Site → Run workflow.
 3. New entries start with only a title, link and timestamp. Running `/enrich` in Claude Code fills in the category, description and tags from the episode's captions.
 
 ## Editing the data

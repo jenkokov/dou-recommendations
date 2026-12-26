@@ -4,8 +4,9 @@ on:
   push:
     branches: [main]
   schedule:
-    # Щодня о 13:17 UTC. Випуски виходять у понеділок, решта днів — на випадок затримок.
-    - cron: '17 13 * * *'
+    # Випуски виходять у понеділок о 13:00 за Києвом.
+    - cron: '15 13 * * 1'
+      timezone: Europe/Kyiv
   workflow_dispatch:
 
 concurrency:

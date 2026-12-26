@@ -51,6 +51,7 @@ time { color: var(--muted); }
 .item { max-width: 42em; scroll-margin-top: 24px; overflow-wrap: anywhere; }
 .item:target { box-shadow: -16px 0 0 var(--bg), -20px 0 0 var(--mark); }
 .meta, .foot, .note { font-size: .9rem; color: var(--muted); }
+.archived { margin-left: 6px; padding: 1px 8px; border: 1px solid var(--muted); border-radius: 6px; white-space: nowrap; }
 h3 { font-size: 1.4rem; line-height: 1.25; margin: 2px 0 8px; }
 h3 a { text-decoration: none; }
 h3 a:hover { background: var(--mark); color: var(--on-mark); }

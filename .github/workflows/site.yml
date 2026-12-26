@@ -1,10 +1,10 @@
-name: Сайт
+name: Site
 
 on:
   push:
     branches: [main]
   schedule:
-    # Випуски виходять у понеділок о 13:00 за Києвом.
+    # Episodes come out on Mondays at 13:00 Kyiv time.
     - cron: '15 13 * * 1'
       timezone: Europe/Kyiv
   workflow_dispatch:
@@ -31,14 +31,14 @@ jobs:
         with:
           node-version: 24
       - run: npm test
-      - name: Додати нові випуски з YouTube
+      - name: Add new episodes from YouTube
         if: github.event_name != 'push'
         run: |
           npm run sync
           if ! git diff --quiet data; then
             git config user.name 'github-actions[bot]'
             git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-            git commit -m 'Нові рекомендації з DOU News' data
+            git commit -m 'Add new DOU News recommendations' data
             git push
           fi
       - run: npm run build

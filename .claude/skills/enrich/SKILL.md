@@ -1,17 +1,19 @@
 ---
 name: enrich
-description: Дописує категорії, описи й теги новим рекомендаціям DOU News за транскриптом випуску. Використовуй, коли в data/recommendations.json є рекомендації без about або category, або коли просять опрацювати новий випуск.
+description: Fills in categories, descriptions and tags for new DOU News recommendations from the episode captions. Use when data/recommendations.json has recommendations without about or category, or when asked to process a new episode.
 ---
 
-1. `git pull`, потім `npm run sync`.
-2. `npm run build` покаже рекомендації без опису. Якщо таких немає, скажи про це й зупинись.
-3. Для кожного такого випуску виконай `npm run transcript -- <номер>`. Це автосубтитри: назви й імена в них часто перекручені, тож звіряй їх зі сторінкою за посиланням.
-4. У `data/recommendations.json` заповни поля за зразком сусідніх випусків:
-   - `title` — коротка назва самої речі, без «Стаття про…»;
-   - `category` — ключ із `categories`; `format` — бери з уже вживаних;
-   - `time` — секунда, з якої починається саме ця рекомендація;
-   - `about` — одне речення, що це;
-   - `why` — одне-два речення від першої особи, чому Женя це радить. Лише те, що справді сказано у відео;
-   - `tags` — 1–3 теги, за можливості вже вживані.
-5. Якщо рекомендація складається з кількох речей, об’єднай їх в один запис із `links`. Разові збори коштів прибери.
-6. `npm test && npm run build`. Покажи дописані записи й запитай, чи комітити та пушити.
+All content fields are written in Ukrainian.
+
+1. Run `git pull`, then `npm run sync`.
+2. `npm run build` lists recommendations without a description. If there are none, say so and stop.
+3. For each such episode run `npm run transcript -- <number>`. These are auto-generated captions that often garble names, so check them against the linked page.
+4. In `data/recommendations.json`, fill in the fields, following the neighbouring episodes:
+   - `title`: short name of the thing itself, without «Стаття про…»;
+   - `category`: a key from `categories`; `format`: reuse an existing value;
+   - `time`: the second when this particular recommendation starts;
+   - `about`: one sentence on what it is;
+   - `why`: one or two sentences in the first person on why Zhenya recommends it. Only what was actually said in the video;
+   - `tags`: 1–3 tags, reusing existing ones where possible.
+5. If one recommendation covers several things, merge them into one entry with `links`. Remove one-off fundraisers.
+6. Run `npm test && npm run build`. Show the new entries and ask whether to commit and push.

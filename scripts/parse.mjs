@@ -14,7 +14,7 @@ export function cleanUrl(raw) {
   return url.href;
 }
 
-/** Дістає з опису відео блок рекомендацій і таймкод розділу. */
+/** Extracts the recommendations block and its timecode from a video description. */
 export function parseDescription(description) {
   const lines = description.split('\n').map((line) => line.trim());
   const headings = lines.filter((line) => HEADING_RE.test(line) && !URL_RE.test(line));
@@ -35,7 +35,7 @@ export function parseDescription(description) {
   return { time: timecode ? toSeconds(timecode) : null, items };
 }
 
-/** Номер випуску з заголовка, або null, якщо це не DOU News. */
+/** Episode number from the title, or null if the video is not DOU News. */
 export function episodeNumber(title) {
   const match = title.match(/DOU News\s*#(\d+)/i) ?? title.match(/^#(\d{3,})$/);
   return match ? Number(match[1]) : null;

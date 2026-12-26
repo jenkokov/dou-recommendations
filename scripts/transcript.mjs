@@ -1,4 +1,4 @@
-// Друкує, що Женя каже в розділі рекомендацій: npm run transcript -- 281
+// Prints what is said in the recommendations section: npm run transcript -- 281
 import { execFileSync } from 'node:child_process';
 import { mkdtemp, readFile, rm } from 'node:fs/promises';
 import { tmpdir } from 'node:os';
@@ -7,7 +7,7 @@ import { readData } from './data.mjs';
 
 const number = Number(process.argv[2]);
 const episode = (await readData()).episodes.find((e) => e.number === number);
-if (!episode) throw new Error(`Випуску #${process.argv[2]} немає в data/recommendations.json`);
+if (!episode) throw new Error(`Episode #${process.argv[2]} is not in data/recommendations.json`);
 
 const dir = await mkdtemp(join(tmpdir(), 'dou-'));
 try {

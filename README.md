@@ -1,41 +1,53 @@
-# Рекомендації з DOU News
+# DOU News recommendations
 
-Усі рекомендації Євгена Ковалевського з рубрики «Рекомендації» в DOU News: сторінка з пошуком і Markdown-файл для агентів.
+Everything Yevhen Kovalevskyi has recommended on [DOU News](https://www.youtube.com/@DOU_youtube), a weekly Ukrainian tech news show: a searchable site plus Markdown and JSON for AI agents.
 
-## Як це працює
+**Site:** https://jenkokov.github.io/dou-recommendations/
 
-1. Рекомендації потрапляють в опис відео на YouTube, як і зараз: рядок `Рекомендації:`, а під ним `Назва — посилання`.
-2. GitHub Actions щопонеділка о 13:15 за Києвом читає RSS каналу, додає новий випуск у `data/recommendations.json` і оновлює сайт.
-3. Щоб з’явилися категорія, опис і теги, запустіть у цій папці Claude Code з командою `/enrich`. Він прочитає субтитри випуску й заповнить поля. До того рекомендація вже є на сайті, але лише з назвою, посиланням і таймкодом.
+The content is in Ukrainian. Code, issues and pull requests are in English.
 
-Якщо випуск вийшов пізніше або не хочеться чекати розкладу: вкладка Actions → «Сайт» → Run workflow.
+## For agents
 
-## Правити руками
+- [recommendations.md](https://jenkokov.github.io/dou-recommendations/recommendations.md): grouped by category, with descriptions, tags and links to the moment in the video
+- [recommendations.json](https://jenkokov.github.io/dou-recommendations/recommendations.json): the same data, structured
 
-Єдине джерело даних — `data/recommendations.json`. Після пушу в `main` сайт збереться сам. Обов’язкові лише `title` та, якщо воно є, `url`.
+Descriptions are short paraphrases based on auto-generated captions, not quotes.
 
-| Поле | Що це |
+## How it works
+
+1. Each episode's YouTube description lists its recommendations under a `Рекомендації:` heading, one `Name — link` per line.
+2. Every Monday at 13:15 Kyiv time, GitHub Actions reads the channel's RSS feed, adds any new episode to `data/recommendations.json` and deploys the site. To run it sooner, go to Actions → Site → Run workflow.
+3. New entries start with only a title, link and timestamp. Running `/enrich` in Claude Code fills in the category, description and tags from the episode's captions.
+
+## Editing the data
+
+`data/recommendations.json` is the single source of truth. Pushing to `main` rebuilds the site. Only `title` is required for a recommendation.
+
+| Field | Meaning |
 | --- | --- |
-| `category` | ключ зі списку `categories` на початку файлу |
-| `format` | Стаття, Сервіс, Гра тощо |
-| `time` | секунда у відео |
-| `about`, `why` | що це і чому варто |
-| `links` | кілька посилань в одній рекомендації |
-| `archiveUrl` | копія, якщо оригінал зник |
+| `url` | main link |
+| `links` | several links under one recommendation |
+| `archiveUrl` | archived copy, for when the original is gone; the site marks these entries |
+| `category` | a key from `categories` at the top of the file |
+| `format` | what it is, in Ukrainian: `Стаття`, `Сервіс`, `Гра` and so on |
+| `time` | position in the video, in seconds |
+| `about` | what it is |
+| `why` | why Yevhen recommends it, in the first person and only as said in the video |
+| `tags` | one to three tags |
 
-## Для агентів
+## Development
 
-На сайті поруч зі сторінкою лежать `recommendations.md` і `recommendations.json`.
-
-## Локально
-
-Потрібен Node.js 24+, а для `transcript` ще й `yt-dlp`. Залежностей немає.
+You need Node.js 24 or later, and `yt-dlp` for `transcript`. There are no npm dependencies.
 
 ```sh
 npm test
-npm run build              # збирає dist/
-npm run sync               # додає нові випуски
-npm run transcript -- 281  # що сказано про рекомендації у випуску
+npm run build              # builds dist/
+npm run sync               # adds new episodes
+npm run transcript -- 281  # prints what was said about an episode's recommendations
 ```
 
-Шрифт — [Fixel](https://github.com/MacPaw/Fixel) від MacPaw, ліцензія OFL.
+Found a dead link or a mistake? Open an issue or a pull request.
+
+## Credits
+
+The site uses [Fixel](https://github.com/MacPaw/Fixel) by MacPaw, licensed under the [OFL](site/fonts/OFL.txt).

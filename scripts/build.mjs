@@ -1,4 +1,4 @@
-// Збирає dist/: сторінку, recommendations.md для агентів і recommendations.json.
+// Builds dist/: the page, recommendations.md for agents and recommendations.json.
 import { cp, mkdir, readFile, rm, writeFile } from 'node:fs/promises';
 import { readData, validate } from './data.mjs';
 
@@ -13,7 +13,8 @@ const videoUrl = (episode, time) => `https://www.youtube.com/watch?v=${episode.v
 const mainUrl = (item) => item.archiveUrl ?? item.url;
 
 function renderItem(item, episode, index, categories) {
-  const meta = [item.format, categories[item.category]].filter(Boolean).map(esc).join(' · ');
+  const meta = [item.format, categories[item.category]].filter(Boolean).map(esc).join(' · ')
+    + (item.archiveUrl ? ' <span class="archived">Архівна копія</span>' : '');
   const title = mainUrl(item) ? `<a href="${esc(mainUrl(item))}" target="_blank" rel="noopener">${esc(item.title)}</a>` : esc(item.title);
   const links = (item.links ?? []).map((l) => `<li><a href="${esc(l.url)}" target="_blank" rel="noopener">${esc(l.title)}</a></li>`).join('');
   const search = [item.title, item.about, item.why, item.format, categories[item.category], ...(item.tags ?? []), `#${episode.number}`]
@@ -93,5 +94,5 @@ if (import.meta.main) {
   await writeFile(new URL('recommendations.md', dist), renderMarkdown(data));
   await writeFile(new URL('recommendations.json', dist), JSON.stringify(data));
   const bare = data.episodes.flatMap((e) => e.items.filter((i) => !i.about || !i.category).map((i) => `#${e.number} ${i.title}`));
-  console.log(`Зібрано dist/${bare.length ? `. Ще без опису: ${bare.join('; ')}` : ''}`);
+  console.log(`Built dist/${bare.length ? `. Missing description or category: ${bare.join('; ')}` : ''}`);
 }

@@ -28,7 +28,15 @@ ${item.archiveUrl ? '<p class="note">Оригінал уже не відкрив
 </article>`;
 }
 
-export function renderHtml(template, { categories, episodes }) {
+export function renderBanner(banner) {
+  if (!banner) return '';
+  const { text, action, url, until } = banner;
+  if (!text || !action || !/^https:\/\//.test(url)) throw new Error('data/banner.json needs text, action and an https url');
+  if (until && !/^\d{4}-\d{2}-\d{2}$/.test(until)) throw new Error('data/banner.json: until must be YYYY-MM-DD');
+  return `<a class="banner" href="${esc(url)}"${until ? ` data-until="${until}"` : ''} target="_blank" rel="noopener"><span>${esc(text)}</span> <b>${esc(action)}</b></a>`;
+}
+
+export function renderHtml(template, { categories, episodes }, banner = null) {
   const items = episodes.flatMap((episode) => episode.items);
   const chips = Object.entries(categories).map(([id, label]) => {
     const total = items.filter((item) => item.category === id).length;
@@ -40,6 +48,7 @@ export function renderHtml(template, { categories, episodes }) {
 </section>`).join('\n');
   const slots = {
     SUMMARY: `${count(items.length, 'рекомендація', 'рекомендації', 'рекомендацій')} з ${count(episodes.length, 'випуску', 'випусків', 'випусків')} DOU News`,
+    BANNER: renderBanner(banner),
     TOTAL: items.length,
     CHIPS: chips,
     EPISODES: list,
@@ -80,6 +89,7 @@ export function renderMarkdown({ categories, episodes }) {
 
 if (import.meta.main) {
   const data = await readData();
+  const banner = JSON.parse(await readFile(new URL('data/banner.json', ROOT), 'utf8'));
   const errors = validate(data);
   if (errors.length) {
     console.error(errors.join('\n'));
@@ -89,7 +99,7 @@ if (import.meta.main) {
   await rm(dist, { recursive: true, force: true });
   await mkdir(dist);
   await cp(new URL('site/', ROOT), dist, { recursive: true });
-  await writeFile(new URL('index.html', dist), renderHtml(await readFile(new URL('site/index.html', ROOT), 'utf8'), data));
+  await writeFile(new URL('index.html', dist), renderHtml(await readFile(new URL('site/index.html', ROOT), 'utf8'), data, banner));
   await writeFile(new URL('recommendations.md', dist), renderMarkdown(data));
   await writeFile(new URL('recommendations.json', dist), JSON.stringify(data));
   const bare = data.episodes.flatMap((e) => e.items.filter((i) => !i.about || !i.category).map((i) => `#${e.number} ${i.title}`));

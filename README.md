@@ -35,6 +35,10 @@ Descriptions are short paraphrases based on auto-generated captions, not quotes.
 | `why` | why Yevhen recommends it, in the first person and only as said in the video |
 | `tags` | one to three tags |
 
+## Banner
+
+`data/banner.json` controls the strip at the top of the page: `text`, `action` (the link label), `url` and an optional `until`, the last day to show it (Kyiv time). To remove the banner, replace the file contents with `null`.
+
 ## Development
 
 You need Node.js 24 or later, and `yt-dlp` for `transcript`. There are no npm dependencies.

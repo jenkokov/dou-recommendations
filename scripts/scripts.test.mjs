@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict';
 import { test } from 'node:test';
 import { readData, formatData, validate } from './data.mjs';
-import { renderHtml, renderMarkdown } from './build.mjs';
+import { renderBanner, renderHtml, renderMarkdown } from './build.mjs';
 import { episodeNumber, parseDescription } from './parse.mjs';
 import { newEpisodes, parseFeed } from './sync.mjs';
 
@@ -75,4 +75,12 @@ test('a recommendation without a description builds, and HTML is escaped', () =>
 test('unsafe links fail validation', () => {
   const data = { categories: {}, episodes: [{ number: 1, date: '2026-01-01', videoId: 'aaaaaaaaaaa', items: [{ title: 'x', url: 'javascript:alert(1)' }] }] };
   assert.equal(validate(data).length, 1);
+});
+
+test('banner is optional, escaped and validated', () => {
+  const banner = { text: 'A & B', action: 'Go', url: 'https://x.com/', until: '2027-01-15' };
+  assert.equal(renderBanner(null), '');
+  assert.match(renderBanner(banner), /data-until="2027-01-15".*A &#38; B/);
+  assert.throws(() => renderBanner({ ...banner, url: 'javascript:alert(1)' }));
+  assert.throws(() => renderBanner({ ...banner, until: '15.01.2027' }));
 });

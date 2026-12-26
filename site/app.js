@@ -1,3 +1,7 @@
+const banner = document.querySelector('.banner');
+// Dates compare as YYYY-MM-DD strings; "sv" formats them that way.
+if (banner?.dataset.until < new Intl.DateTimeFormat('sv', { timeZone: 'Europe/Kyiv' }).format()) banner.remove();
+
 const input = document.querySelector('#q');
 const status = document.querySelector('#status');
 const chips = [...document.querySelectorAll('.chip')];

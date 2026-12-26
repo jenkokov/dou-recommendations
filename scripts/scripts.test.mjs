@@ -27,6 +27,11 @@ test('старіший формат: блок одразу після таймк
   assert.deepEqual(result.items, [{ title: 'Відео', url: 'https://a.com/' }, { title: 'Гра Slay the Spire II' }]);
 });
 
+test('найстаріші формати: інший заголовок, порожній рядок, тире на початку', () => {
+  assert.deepEqual(parseDescription('26:19 Що Женя радить цього тижня\nArc https://arc.net/'), { time: 1579, items: [{ title: 'Arc', url: 'https://arc.net/' }] });
+  assert.deepEqual(parseDescription('Цього тижня Женя рекомендує:\n\n— https://a.com/x\n– гра Astro Bot').items, [{ title: 'a.com', url: 'https://a.com/x' }, { title: 'гра Astro Bot' }]);
+});
+
 test('навігація без блоку рекомендацій нічого не дає', () => {
   assert.deepEqual(parseDescription('24:12 Рекомендації\n26:38 Outro').items, []);
 });

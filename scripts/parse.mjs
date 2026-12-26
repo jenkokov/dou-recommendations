@@ -1,5 +1,5 @@
 const URL_RE = /https?:\/\/\S+/;
-const HEADING_RE = /рекомендац|рекомендує Женя/i;
+const HEADING_RE = /рекомендац|(?:радить|рекомендує).*Женя|Женя.*(?:радить|рекомендує)/i;
 const TIMECODE_RE = /^((?:\d+:)?\d{1,2}:\d{2})\s/;
 
 export function toSeconds(timecode) {
@@ -21,10 +21,13 @@ export function parseDescription(description) {
   const timecode = headings.map((line) => line.match(TIMECODE_RE)?.[1]).find(Boolean);
 
   const items = [];
-  for (const line of headings.length ? lines.slice(lines.lastIndexOf(headings.at(-1)) + 1) : []) {
+  const heading = headings.at(-1);
+  const block = heading ? lines.slice(lines.lastIndexOf(heading) + 1) : [];
+  if (heading?.endsWith(':')) while (block[0] === '') block.shift();
+  for (const line of block) {
     if (!line || TIMECODE_RE.test(line)) break;
     const url = line.match(URL_RE)?.[0];
-    const title = (url ? line.slice(0, line.indexOf(url)) : line).replace(/[\s\u200b:–—-]+$/u, '');
+    const title = (url ? line.slice(0, line.indexOf(url)) : line).replace(/^[\s–—-]+|[\s\u200b:–—-]+$/gu, '');
     if (url) items.push({ title: title || new URL(url).hostname, url: cleanUrl(url) });
     else if (!line.endsWith(':')) items.push({ title });
   }

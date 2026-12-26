@@ -3,6 +3,8 @@ import { episodeNumber, parseDescription } from './parse.mjs';
 import { readData, writeData } from './data.mjs';
 
 const FEED = 'https://www.youtube.com/feeds/videos.xml?channel_id=UC6If-LcFxUDJhgL9dmB8oMA';
+// This project's own links, in case an episode mentions the site itself.
+const OWN_LINK = /^https:\/\/(?:jenkokov\.github\.io|github\.com\/jenkokov)\/dou-recommendations(?:[/?#]|$)/i;
 const ENTITIES = { lt: '<', gt: '>', quot: '"', apos: "'", '#39': "'", amp: '&' };
 
 const decode = (text) => text.replace(/&(lt|gt|quot|apos|#39|amp);/g, (_, name) => ENTITIES[name]);
@@ -22,7 +24,8 @@ export function newEpisodes(videos, known) {
   for (const { videoId, title, date, description } of videos) {
     const number = episodeNumber(title);
     if (!number || known.has(number)) continue;
-    const { time, items } = parseDescription(description);
+    const { time, items: listed } = parseDescription(description);
+    const items = listed.filter((item) => !OWN_LINK.test(item.url ?? ''));
     if (!items.length) {
       console.warn(`#${number}: no recommendations in the description yet, will retry on the next run`);
       continue;

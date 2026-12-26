@@ -52,4 +52,5 @@ Found a dead link or a mistake? See [CONTRIBUTING.md](CONTRIBUTING.md).
 
 - Code: [MIT](LICENSE)
 - Recommendations, meaning `data/` and the generated `recommendations.md` and `recommendations.json`: [CC BY 4.0](data/LICENSE). Credit "Yevhen Kovalevskyi, DOU News" with a link to the site.
+- The photo in `site/og.jpg`: all rights reserved, not covered by the licenses above
 - [Fixel](https://github.com/MacPaw/Fixel) font by MacPaw: [OFL](site/fonts/OFL.txt)

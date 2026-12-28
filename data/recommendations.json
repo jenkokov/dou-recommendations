@@ -12,6 +12,23 @@
   },
   "episodes": [
     {
+      "number": 282,
+      "date": "2026-12-28",
+      "videoId": "JH9I-d9MX3o",
+      "items": [
+        {
+          "title": "Getting started with open models",
+          "url": "https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0",
+          "time": 1232
+        },
+        {
+          "title": "Серіал на IMDb",
+          "url": "https://www.imdb.com/title/tt13918446/",
+          "time": 1232
+        }
+      ]
+    },
+    {
       "number": 281,
       "date": "2026-12-21",
       "videoId": "DkSqPrNTgZQ",
